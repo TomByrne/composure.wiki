@@ -10,4 +10,7 @@ Each conceptual item in your game/app will be a ComposeGroup, with a bunch of Tr
 
 These ComposeGroups must be added to the ComposeRoot object to be active, and can also be parented to other ComposeGroup objects (forming a heirarchy).
 
+**Basics**
 * [Hello World](https://github.com/TomByrne/composure-hx/wiki/Hello-World)
+* [ComposeGroup, ComposeRoot & ComposeItem](https://github.com/TomByrne/composure-hx/wiki/ComposeGroup,-ComposeRoot-&-ComposeItem)
+
