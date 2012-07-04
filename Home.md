@@ -1,3 +1,6 @@
+	Composure can be installed via haxelib using the commandline:
+	haxelib install composure-hx
+
 ## Introducing Composure for Haxe (with Dependency Injection)
 Class inheritance is massively overused by developers, and by replacing it with a solid composition design, a lot of code becomes a lot more reusable.
 
@@ -14,5 +17,4 @@ These ComposeGroups must be added to the ComposeRoot object to be active, and ca
 * [Hello World](http://github.com/TomByrne/composure-hx/wiki/Hello-World)
 * [ComposeGroup, ComposeRoot & ComposeItem](http://github.com/TomByrne/composure-hx/wiki/ComposeGroup,-ComposeRoot-&-ComposeItem)
 * [Dependency Injection & metadata](http://github.com/TomByrne/composure-hx/wiki/Dependency-Injection-&-metadata)
-
 
