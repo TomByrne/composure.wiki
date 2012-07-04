@@ -40,7 +40,7 @@ Here is an example where the injector is told to pass through the ComposeGroup t
 		public function performAction():Void;
 	}
 
-** Using PropInjector**
+**Using PropInjector**
 When the `@inject` metadata tag is used, the injector macro creates PropInjector objects which, like Injector objects, can be manually created for more control over injection.
 
 In this example, a trait will seek out another trait only when it has a third sibling trait.
