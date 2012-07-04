@@ -12,6 +12,8 @@ In this example, a single ComposeGroup is added to the root. It has two simple T
 	
 		root.addItem(item);
 	}
+
+
 	class MessageTrait{
 	
 		public var msg:String;
@@ -20,6 +22,8 @@ In this example, a single ComposeGroup is added to the root. It has two simple T
 			this.msg = msg;
 		}
 	}
+
+
 	class LogTrait extends AbstractTrait{
 	
 		@inject
