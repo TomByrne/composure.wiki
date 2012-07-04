@@ -109,3 +109,26 @@ In this example, an FPSTrait is added to a ComposeGroup whic is a descendant of 
 			textDisplay.text = "Intended Framerate: "+frameUpdater.getFPS();
 		}
 	}
+
+**Using injector tags without inheriting from AbstractTrait**
+In all of these examples, AbstractTrait is extended. This forces the macro system to check you class for `@inject/injectAdd/injectRemove` tags.
+If, for whatever reason, you wish to use these tags without extending AbstractTrait, it is possible to manually list your class with the macro like this:
+
+	@:build(org.tbyrne.composure.macro.InjectorMacro.inject())
+	class FPSTrait implements IUpdateOnFrameTrait
+	{
+		@inject({sibl='false',asc='true'})
+		private var frameUpdater:FrameUpdater;
+		private var textDisplay:TextField;
+	
+		public function new() 
+		{
+			super();
+
+			textDisplay = new TextField();
+		}
+		
+		public function update():Void{
+			textDisplay.text = "Intended Framerate: "+frameUpdater.getFPS();
+		}
+	}
