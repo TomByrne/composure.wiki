@@ -38,7 +38,7 @@ Using the `@injectAdd` and `@injectRemove` tags, a trait can access **all** trai
 
 Typically, this will be used with the `desc='true'` option which changes the behaviour to search in descendant ComposeGroups for Traits.
 
-By also specifying `sibl='false'`, we prevent the it from searching the traits of the ComposeGroup that this Trait is added to.
+By also specifying `sibl='false'`, we prevent the it from searching the traits of the ComposeGroup that this Trait is added to, unlike the other metadata options, this defaults to true.
 
 Notice these options only need to be specified once (on either the `@injectAdd` tag or the `@injectRemove` tag, but not both).
 These options can also be used on the `@inject` tag.
