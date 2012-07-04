@@ -18,3 +18,5 @@ These ComposeGroups must be added to the ComposeRoot object to be active, and ca
 * [ComposeGroup, ComposeRoot & ComposeItem](http://github.com/TomByrne/composure-hx/wiki/ComposeGroup,-ComposeRoot-&-ComposeItem)
 * [Dependency Injection & metadata](http://github.com/TomByrne/composure-hx/wiki/Dependency-Injection-&-metadata)
 
+**More**
+* [Coupling Display Hierarchies and Composure (Using EaselJS example)](https://github.com/TomByrne/composure-hx/wiki/Coupling-Display-Hierarchies-and-Composure-(Using-EaselJS-example)
