@@ -8,6 +8,7 @@ Composure has three core classes to represent these nodes:
 
 
 **Overriding ComposeGroup & Prefabs**
+
 Normally, it's recommended not to override ComposeGroup ever. All the logic of your application items should exist within descreet, interchangable Traits.
 
 The exception to this is the case of Prefabs, these are game items which have a preconfigured list of Traits. This can be a convenient way of spawning heaps of similar items quickly or creating preconfigured items for use by other developers.
