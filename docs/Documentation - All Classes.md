@@ -1,40 +1,40 @@
 
-* [ComposeGroup](ComposeGroup)
+* [org.tbyrne.composure.core.ComposeGroup](ComposeGroup)
 
-* [ComposeItem](ComposeItem)
+* [org.tbyrne.composure.core.ComposeItem](ComposeItem)
 
-* [ComposeRoot](ComposeRoot)
+* [org.tbyrne.composure.core.ComposeRoot](ComposeRoot)
 
-* [AbstractInjector](AbstractInjector)
+* [org.tbyrne.composure.injectors.AbstractInjector](AbstractInjector)
 
-* [IInjector](IInjector)
+* [org.tbyrne.composure.injectors.IInjector](IInjector)
 
-* [Injector](Injector)
+* [org.tbyrne.composure.injectors.Injector](Injector)
 
-* [InjectorMarrier](InjectorMarrier)
+* [org.tbyrne.composure.injectors.InjectorMarrier](InjectorMarrier)
 
-* [PropInjector](PropInjector)
+* [org.tbyrne.composure.injectors.PropInjector](PropInjector)
 
-* [InjectorAccess](InjectorAccess)
+* [org.tbyrne.composure.macro.InjectorAccess](InjectorAccess)
 
-* [InjectorMacro](InjectorMacro)
+* [org.tbyrne.composure.macro.InjectorMacro](InjectorMacro)
 
-* [ITraitRestriction](ITraitRestriction)
+* [org.tbyrne.composure.restrictions.ITraitRestriction](ITraitRestriction)
 
-* [SingularTraitRestriction](SingularTraitRestriction)
+* [org.tbyrne.composure.restrictions.SingularTraitRestriction](SingularTraitRestriction)
 
-* [AbstractTrait](AbstractTrait)
+* [org.tbyrne.composure.traits.AbstractTrait](AbstractTrait)
 
-* [ITrait](ITrait)
+* [org.tbyrne.composure.traits.ITrait](ITrait)
 
-* [TraitCollection](TraitCollection)
+* [org.tbyrne.composure.traits.TraitCollection](TraitCollection)
 
-* [AddType](AddType)
+* [org.tbyrne.composure.utils.AddType](AddType)
 
-* [GenerationChecker](GenerationChecker)
+* [org.tbyrne.composure.utils.GenerationChecker](GenerationChecker)
 
-* [ItemType](ItemType)
+* [org.tbyrne.composure.utils.ItemType](ItemType)
 
-* [TraitChecker](TraitChecker)
+* [org.tbyrne.composure.utils.TraitChecker](TraitChecker)
 
-* [TraitFurnisher](TraitFurnisher)
+* [org.tbyrne.composure.utils.TraitFurnisher](TraitFurnisher)
