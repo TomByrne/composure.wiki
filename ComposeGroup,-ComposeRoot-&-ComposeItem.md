@@ -13,7 +13,7 @@ Normally, it's recommended not to override ComposeGroup ever. All the logic of y
 
 The exception to this is the case of Prefabs, these are game items which have a preconfigured list of Traits. This can be a convenient way of spawning heaps of similar items quickly or creating preconfigured items for use by other developers.
 For example:
-
+```hx
 	class Bullet extends ComposeItem
 	{
 	
@@ -27,7 +27,7 @@ For example:
 		}
 		
 	}
-
+```
 
 **Some Tips**
 * However irresistible, try not to represent numerous conceptual items as Traits added to a common ComposeGroup. If there are too many of them to bother creating ComposeGroups/ComposeItems individually, then it's probably best that they all reside within a single Trait (a particle engine, for example).

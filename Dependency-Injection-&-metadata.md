@@ -8,7 +8,7 @@ For this to be usable though, it must be really easy for Traits to gain access t
 Using the `@inject` metadata tag, access to a trait of a certain type can be gained.
 
 In this example, this ImageTrait class has it's sibling PositionTrait class injected in, so that it can apply the numerical position to the image itself:
-
+```hx
 	class ImageTrait extends AbstractTrait, implements IUpdateOnFrameTrait
 	{
 		@inject
@@ -28,7 +28,7 @@ In this example, this ImageTrait class has it's sibling PositionTrait class inje
 			image.y = position.y;
 		}
 	}
-
+```
 This means that the positioning logic is completely separate from the display logic, meaning that the display can swapped out at any time.
 
 
@@ -44,7 +44,7 @@ Notice these options only need to be specified once (on either the `@injectAdd` 
 These options can also be used on the `@inject` tag.
 
 This example trait would be added to the stage or root item to update all IUpdateOnFrameTraits (like the ImageTrait above) at a set interval.
-
+```hx
 	class FrameUpdater extends AbstractTrait
 	{
 		private var timer:Timer;
@@ -83,7 +83,7 @@ This example trait would be added to the stage or root item to update all IUpdat
 			return Std.int(1000/interval_ms);
 		}
 	}
-
+```
 
 
 **Accessing an ascendant trait**
@@ -91,7 +91,7 @@ This example trait would be added to the stage or root item to update all IUpdat
 There is a third option on the metadata tags which will cause them to search their ascendants for a certain trait type. This can be used with `@inject` to get a single trait, or with `@injectAdd/injectRemove` to get all matching traits.
 
 In this example, an FPSTrait is added to a ComposeGroup whic is a descendant of the stage/root to display the intended frames per second by accessing the FrameUpdater trait from the stage/root:
-
+```hx
 	class FPSTrait extends AbstractTrait, implements IUpdateOnFrameTrait
 	{
 		@inject({sibl='false',asc='true'})
@@ -109,11 +109,11 @@ In this example, an FPSTrait is added to a ComposeGroup whic is a descendant of 
 			textDisplay.text = "Intended Framerate: "+frameUpdater.getFPS();
 		}
 	}
-
+```
 **Using injector tags without inheriting from AbstractTrait**
 In all of these examples, AbstractTrait is extended. This forces the macro system to check you class for `@inject/injectAdd/injectRemove` tags.
 If, for whatever reason, you wish to use these tags without extending AbstractTrait, it is possible to manually list your class with the macro like this:
-
+```hx
 	@:build(org.tbyrne.composure.macro.InjectorMacro.inject())
 	class FPSTrait implements IUpdateOnFrameTrait
 	{
@@ -132,3 +132,4 @@ If, for whatever reason, you wish to use these tags without extending AbstractTr
 			textDisplay.text = "Intended Framerate: "+frameUpdater.getFPS();
 		}
 	}
+```
