@@ -3,7 +3,7 @@ This is possible using the `@bind` build macro, as mentioned on the [metadata pa
 
 It's worth looking into how the macro achieves this though, as occasionally it is necessary to implement this manually (especially if you're using composure in a target language where macros are unavailable).
 When this type of implementation is found:
-
+```hx
 	class PositionDisplay extends AbstractTrait{
 
 		@inject
@@ -13,9 +13,9 @@ When this type of implementation is found:
 			super();
 		}
 	}
-
+```
 The build macro amends it to this:
-
+```hx
 	class PositionDisplay extends AbstractTrait{
 
 		public var position:Position;
@@ -26,11 +26,11 @@ The build macro amends it to this:
 			addInjector(new PropInjector(Position, this, "suspect"));
 		}
 	}
-
+```
 So when your trait does not extend AbstractTrait (and the method addInjector is unavailable), the macro must behave differently.
 
 When the macro comes this (equivilant) class:
-
+```hx
 	@:build(org.tbyrne.composure.macro.InjectorMacro.inject())
 	class PositionDisplay{
 
@@ -41,9 +41,9 @@ When the macro comes this (equivilant) class:
 			super();
 		}
 	}
-
+```
 The build macro amends it to this:
-
+```hx
 	class PositionDisplay extends AbstractTrait{
 
 		public var position:Position;
@@ -61,3 +61,4 @@ The build macro amends it to this:
 			return _proxiedTrait;
 		}
 	}
+```
