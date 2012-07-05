@@ -1,5 +1,4 @@
-
-* (ComposeGroup)[/ComposeGroup]
+* [ComposeGroup](/ComposeGroup)
 
 * (ComposeItem)[/ComposeItem]
 
