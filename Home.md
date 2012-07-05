@@ -23,3 +23,4 @@ These ComposeGroups must be added to the ComposeRoot object to be active, and ca
 * [Coupling Display Hierarchies and Composure (Using EaselJS example)](http://github.com/TomByrne/composure-hx/wiki/Coupling-Display-Hierarchies-and-Composure-(Using-EaselJS-example\))
 * [Macro under-the-hood & Proxy Traits](http://github.com/TomByrne/composure-hx/wiki/Macro-under-the-hood-&-Proxy-Traits)
 
+**[Documentation](http://github.com/TomByrne/composure-hx/wiki/Documentation---All-Classes)**
