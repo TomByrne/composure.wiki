@@ -105,4 +105,4 @@ Now you could use easelJS from within haxe (and with a completely abstracted dis
 			return new ComposeGroup([new DisplayObjectTrait(display)]);
 		}
 	}
-``
+```
