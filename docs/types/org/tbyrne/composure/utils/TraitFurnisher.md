@@ -4,10 +4,10 @@
 
 > Type: **class**
 
-> Extends: **[org.tbyrne.composure.traits.AbstractTrait](http://github.com/TomByrne/composure-hx/wiki/AbstractTrait)**
+> Extends: **[org.tbyrne.composure.traits.AbstractTrait](AbstractTrait)**
 
 > Implements:
-* ****[org.tbyrne.composure.traits.ITrait](http://github.com/TomByrne/composure-hx/wiki/ITrait)****
+* **[org.tbyrne.composure.traits.ITrait](ITrait)**
 
 <!-- Comment block -->
 

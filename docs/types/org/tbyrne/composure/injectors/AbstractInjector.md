@@ -5,7 +5,7 @@
 > Type: **class**
 
 > Implements:
-* ****[org.tbyrne.composure.injectors.IInjector](http://github.com/TomByrne/composure-hx/wiki/IInjector)****
+* **[org.tbyrne.composure.injectors.IInjector](IInjector)**
 
 > Subclasses: **org.tbyrne.composure.injectors.Injector**
 

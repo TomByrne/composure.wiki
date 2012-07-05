@@ -4,7 +4,7 @@
 
 > Type: **class**
 
-> Extends: **[org.tbyrne.composure.core.ComposeItem](http://github.com/TomByrne/composure-hx/wiki/ComposeItem)**
+> Extends: **[org.tbyrne.composure.core.ComposeItem](ComposeItem)**
 
 > Subclasses: **org.tbyrne.composure.core.ComposeRoot**
 

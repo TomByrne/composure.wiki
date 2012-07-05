@@ -4,10 +4,10 @@
 
 > Type: **class**
 
-> Extends: **[org.tbyrne.composure.injectors.AbstractInjector](http://github.com/TomByrne/composure-hx/wiki/AbstractInjector)**
+> Extends: **[org.tbyrne.composure.injectors.AbstractInjector](AbstractInjector)**
 
 > Implements:
-* ****[org.tbyrne.composure.injectors.IInjector](http://github.com/TomByrne/composure-hx/wiki/IInjector)****
+* **[org.tbyrne.composure.injectors.IInjector](IInjector)**
 
 <!-- Comment block -->
 

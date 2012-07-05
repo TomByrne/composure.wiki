@@ -5,7 +5,7 @@
 > Type: **class**
 
 > Implements:
-* ****[org.tbyrne.composure.traits.ITrait](http://github.com/TomByrne/composure-hx/wiki/ITrait)****
+* **[org.tbyrne.composure.traits.ITrait](ITrait)**
 
 > Subclasses: **org.tbyrne.composure.utils.TraitFurnisher**
 

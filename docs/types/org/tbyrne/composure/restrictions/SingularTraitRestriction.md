@@ -5,7 +5,7 @@
 > Type: **class**
 
 > Implements:
-* ****[org.tbyrne.composure.restrictions.ITraitRestriction](http://github.com/TomByrne/composure-hx/wiki/ITraitRestriction)****
+* **[org.tbyrne.composure.restrictions.ITraitRestriction](ITraitRestriction)**
 
 <!-- Comment block -->
 
