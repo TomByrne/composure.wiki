@@ -4,7 +4,7 @@ In this example, I'll show how this coupling can be achieved with EaselJS (via [
 
 
 Firstly we must define a trait to wrap the core display objects of the Display system (in the case of EaselJS this is a `createjs.easel.DisplayObject`):
-
+```hx
 	class DisplayObjectTrait extends AbstractSkin
 	{
 		public var displayObject(default, null):DisplayObject;
@@ -19,11 +19,11 @@ Firstly we must define a trait to wrap the core display objects of the Display s
 			this.displayObject = value;
 		}
 	}
-
+```
 This trait gets added to any item which you want to display in EaselJS.
 
 Next we must define the container trait which will search descendent items for DisplayObjectTraits, and add their DisplayObjects to it's own `createjs.easel.Container`.
-
+```hx
 	class ContainerTrait extends DisplayObjectTrait
 	{
 		public var container(default, null):Container;
@@ -48,12 +48,12 @@ Next we must define the container trait which will search descendent items for D
 			container.removeChild(child.displayObject);
 		}
 	}
-
+```
 ContainerTrait uses manually added injectors (as opposed to metadata based ones). This is done so that a `stopDescendingAt` rule can be added, this is a function which returns true when the injector should stop searching below a certain descendant. Using the utility function `TraitChecker.createTraitCheck` we prevent this trait from adding DisplayObjects which are already added to a child Container.
 
 
 Lastly, we need to create a top-level StageTrait, which behaves the same as a ContainerTrait except that it adds itself to the canvas tag in the HTML output:
-
+```hx
 	class StageTrait extends ContainerTrait
 	{
 		var canvas:HTMLCanvasElement;
@@ -74,10 +74,10 @@ Lastly, we need to create a top-level StageTrait, which behaves the same as a Co
 			easelStage.update();
 		}
 	}
-
+```
 
 Now you could use easelJS from within haxe (and with a completely abstracted display layer) like this:
-
+```hx
 	class TestEaselJS 
 	{
 		public static function main() {
@@ -105,3 +105,4 @@ Now you could use easelJS from within haxe (and with a completely abstracted dis
 			return new ComposeGroup([new DisplayObjectTrait(display)]);
 		}
 	}
+``
