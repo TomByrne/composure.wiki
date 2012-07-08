@@ -15,13 +15,7 @@
 
 * [org.tbyrne.composure.injectors.PropInjector](PropInjector)
 
-* [org.tbyrne.composure.macro.InjectorAccess](InjectorAccess)
-
 * [org.tbyrne.composure.macro.InjectorMacro](InjectorMacro)
-
-* [org.tbyrne.composure.restrictions.ITraitRestriction](ITraitRestriction)
-
-* [org.tbyrne.composure.restrictions.SingularTraitRestriction](SingularTraitRestriction)
 
 * [org.tbyrne.composure.traits.AbstractTrait](AbstractTrait)
 
@@ -33,8 +27,14 @@
 
 * [org.tbyrne.composure.utils.GenerationChecker](GenerationChecker)
 
+* [org.tbyrne.composure.utils.ITransmittableTrait](ITransmittableTrait)
+
 * [org.tbyrne.composure.utils.ItemType](ItemType)
+
+* [org.tbyrne.composure.utils.LimitPolicy](LimitPolicy)
 
 * [org.tbyrne.composure.utils.TraitChecker](TraitChecker)
 
 * [org.tbyrne.composure.utils.TraitFurnisher](TraitFurnisher)
+
+* [org.tbyrne.composure.utils.TraitTypeLimiter](TraitTypeLimiter)

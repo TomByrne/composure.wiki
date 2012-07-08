@@ -34,10 +34,3 @@
 
 
 
-#####**getRestrictions** () : Array&lt;<a href="../../../../org/tbyrne/composure/restrictions/ITraitRestriction.html" class="type">org.tbyrne.composure.restrictions.ITraitRestriction</a>&gt;#####
-
-
-
-
-
-

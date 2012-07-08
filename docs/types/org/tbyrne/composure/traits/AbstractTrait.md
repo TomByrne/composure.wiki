@@ -13,7 +13,10 @@
 
 
 
-> Subclasses: **org.tbyrne.composure.utils.TraitFurnisher**
+
+> Subclasses:
+> * **org.tbyrne.composure.utils.TraitFurnisher**
+> * **org.tbyrne.composure.utils.TraitTypeLimiter**
 
 
 
@@ -49,13 +52,6 @@
 
 
 #####**getInjectors** () : Array&lt;<a href="../../../../org/tbyrne/composure/injectors/IInjector.html" class="type">org.tbyrne.composure.injectors.IInjector</a>&gt;#####
-
-
-
-
-
-
-#####**getRestrictions** () : Array&lt;<a href="../../../../org/tbyrne/composure/restrictions/ITraitRestriction.html" class="type">org.tbyrne.composure.restrictions.ITraitRestriction</a>&gt;#####
 
 
 

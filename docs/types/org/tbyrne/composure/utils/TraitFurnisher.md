@@ -106,14 +106,6 @@
 
 
 
-#####**getRestrictions** () : Array&lt;<a href="../../../../org/tbyrne/composure/restrictions/ITraitRestriction.html" class="type">org.tbyrne.composure.restrictions.ITraitRestriction</a>&gt;#####
-> Inherited from: **(org.tbyrne.composure.traits.AbstractTrait)[org.tbyrne.composure.traits.AbstractTrait]**
-
-
-
-
-
-
 #####**removeInjector** (injector : <a href="../../../../org/tbyrne/composure/injectors/IInjector.html" class="type">org.tbyrne.composure.injectors.IInjector</a>) : Void#####
 > Inherited from: **(org.tbyrne.composure.traits.AbstractTrait)[org.tbyrne.composure.traits.AbstractTrait]**
 
