@@ -28,10 +28,10 @@
 
 
 
-
 ##Instance Variables:##
 
 ##### **adoptTrait** (default,set_adoptTrait) : Bool#####
+
 
 
 
@@ -41,7 +41,9 @@
 
 
 
+
 ##### **injectoredTraitType** (default,set_injectoredTraitType) : Class&lt;Dynamic&gt;#####
+
 
 
 
@@ -51,7 +53,9 @@
 
 
 
+
 ##### **searchAscendants** (default,set_searchAscendants) : Bool#####
+
 
 
 
@@ -61,7 +65,9 @@
 
 
 
+
 ##### **searchSiblings** (default,set_searchSiblings) : Bool#####
+
 
 
 
@@ -76,9 +82,7 @@
 
 
 
-
 #####**addTrait** (trait : Dynamic) : Void#####
-
 
 
 
@@ -90,9 +94,7 @@
 
 
 
-
 #####**addTraitType** (traitType : Class&lt;Dynamic&gt;) : Void#####
-
 
 
 
@@ -105,10 +107,8 @@
 
 
 
-
 #####**removeInjector** (injector : <a href="../../../../org/tbyrne/composure/injectors/IInjector.html" class="type">org.tbyrne.composure.injectors.IInjector</a>) : Void#####
 > Inherited from: **(org.tbyrne.composure.traits.AbstractTrait)[org.tbyrne.composure.traits.AbstractTrait]**
-
 
 
 

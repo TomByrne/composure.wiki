@@ -28,11 +28,11 @@
 
 
 
-
 ##Instance Variables:##
 
 ##### **acceptOwnerTrait**  : Bool#####
 > Inherited from (org.tbyrne.composure.injectors.AbstractInjector)[org.tbyrne.composure.injectors.AbstractInjector]
+
 
 
 
@@ -41,8 +41,10 @@
 
 
 
+
 ##### **additionalTraits**  : Array&lt;Class&lt;Dynamic&gt;&gt;#####
 > Inherited from (org.tbyrne.composure.injectors.Injector)[org.tbyrne.composure.injectors.Injector]
+
 
 
 
@@ -51,8 +53,10 @@
 
 
 
+
 ##### **descendants**  : Bool#####
 > Inherited from (org.tbyrne.composure.injectors.AbstractInjector)[org.tbyrne.composure.injectors.AbstractInjector]
+
 
 
 
@@ -61,8 +65,10 @@
 
 
 
+
 ##### **matchProps**  : Hash&lt;Dynamic&gt;#####
 > Inherited from (org.tbyrne.composure.injectors.Injector)[org.tbyrne.composure.injectors.Injector]
+
 
 
 
@@ -71,8 +77,10 @@
 
 
 
+
 ##### **ownerTrait**  : Dynamic#####
 > Inherited from (org.tbyrne.composure.injectors.AbstractInjector)[org.tbyrne.composure.injectors.AbstractInjector]
+
 
 
 
@@ -81,8 +89,10 @@
 
 
 
+
 ##### **passThroughItem**  : Bool#####
 > Inherited from (org.tbyrne.composure.injectors.AbstractInjector)[org.tbyrne.composure.injectors.AbstractInjector]
+
 
 
 
@@ -91,8 +101,10 @@
 
 
 
+
 ##### **siblings**  : Bool#####
 > Inherited from (org.tbyrne.composure.injectors.AbstractInjector)[org.tbyrne.composure.injectors.AbstractInjector]
+
 
 
 
@@ -101,13 +113,16 @@
 
 
 
+
 ##### **stopDescendingAt**  : <a href="../../../../org/tbyrne/composure/core/ComposeItem.html" class="type">org.tbyrne.composure.core.ComposeItem</a> -> <a href="../../../../org/tbyrne/composure/injectors/Injector.html" class="type">Injector</a> -> Bool#####
 > Inherited from (org.tbyrne.composure.injectors.Injector)[org.tbyrne.composure.injectors.Injector]
 
 
 
+
 ##### **unlessHasTraits**  : Array&lt;Class&lt;Dynamic&gt;&gt;#####
 > Inherited from (org.tbyrne.composure.injectors.Injector)[org.tbyrne.composure.injectors.Injector]
+
 
 
 
@@ -121,10 +136,8 @@
 
 
 
-
 #####**injectorRemoved** (trait : Dynamic, item : <a href="../../../../org/tbyrne/composure/core/ComposeItem.html" class="type">org.tbyrne.composure.core.ComposeItem</a>) : Void#####
 > Inherited from: **(org.tbyrne.composure.injectors.AbstractInjector)[org.tbyrne.composure.injectors.AbstractInjector]**
-
 
 
 
@@ -137,7 +150,6 @@
 
 
 
-
 #####**shouldAscend** (item : <a href="../../../../org/tbyrne/composure/core/ComposeItem.html" class="type">org.tbyrne.composure.core.ComposeItem</a>) : Bool#####
 > Inherited from: **(org.tbyrne.composure.injectors.Injector)[org.tbyrne.composure.injectors.Injector]**
 
@@ -145,10 +157,8 @@
 
 
 
-
 #####**shouldDescend** (item : <a href="../../../../org/tbyrne/composure/core/ComposeItem.html" class="type">org.tbyrne.composure.core.ComposeItem</a>) : Bool#####
 > Inherited from: **(org.tbyrne.composure.injectors.Injector)[org.tbyrne.composure.injectors.Injector]**
-
 
 
 

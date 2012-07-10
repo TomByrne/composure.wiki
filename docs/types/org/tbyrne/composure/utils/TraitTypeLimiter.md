@@ -36,11 +36,11 @@
 
 
 
-
 ##Instance Variables:##
 
 ##### **group** (default,null) : <a href="../../../../org/tbyrne/composure/core/ComposeGroup.html" class="type">org.tbyrne.composure.core.ComposeGroup</a>#####
 > Inherited from (org.tbyrne.composure.traits.AbstractTrait)[org.tbyrne.composure.traits.AbstractTrait]
+
 
 
 
@@ -49,12 +49,15 @@
 
 
 
+
 ##### **maxCount** (default,set_maxCount) : Int#####
 
 
 
 
+
 ##### **policy**  : <a href="../../../../org/tbyrne/composure/utils/LimitPolicy.html" class="type">LimitPolicy</a>#####
+
 
 
 
@@ -69,10 +72,8 @@
 
 
 
-
 #####**getInjectors** () : Array&lt;<a href="../../../../org/tbyrne/composure/injectors/IInjector.html" class="type">org.tbyrne.composure.injectors.IInjector</a>&gt;#####
 > Inherited from: **(org.tbyrne.composure.traits.AbstractTrait)[org.tbyrne.composure.traits.AbstractTrait]**
-
 
 
 
@@ -85,9 +86,7 @@
 
 
 
-
 #####**setConcern** (traitType : Class&lt;Dynamic&gt;, ?siblings : Bool, ?descendants : Bool, ?ascendants : Bool) : Void#####
-
 
 
 

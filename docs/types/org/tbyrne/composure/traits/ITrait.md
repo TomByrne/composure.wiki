@@ -19,7 +19,9 @@
 
 
 
+
 ##### **item** (default,set_item) : <a href="../../../../org/tbyrne/composure/core/ComposeItem.html" class="type">org.tbyrne.composure.core.ComposeItem</a>#####
+
 
 
 
@@ -28,7 +30,6 @@
 
 
 #####**getInjectors** () : Array&lt;<a href="../../../../org/tbyrne/composure/injectors/IInjector.html" class="type">org.tbyrne.composure.injectors.IInjector</a>&gt;#####
-
 
 
 

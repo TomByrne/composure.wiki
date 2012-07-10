@@ -19,7 +19,9 @@
 
 
 
+
 ##### **ascendants** (default,null) : Bool#####
+
 
 
 
@@ -29,12 +31,15 @@
 
 
 
+
 ##### **ownerTrait**  : Dynamic#####
 
 
 
 
+
 ##### **siblings** (default,null) : Bool#####
+
 
 
 
@@ -48,9 +53,7 @@
 
 
 
-
 #####**injectorRemoved** (trait : Dynamic, item : <a href="../../../../org/tbyrne/composure/core/ComposeItem.html" class="type">org.tbyrne.composure.core.ComposeItem</a>) : Void#####
-
 
 
 
@@ -62,16 +65,13 @@
 
 
 
-
 #####**shouldAscend** (item : <a href="../../../../org/tbyrne/composure/core/ComposeItem.html" class="type">org.tbyrne.composure.core.ComposeItem</a>) : Bool#####
 
 
 
 
 
-
 #####**shouldDescend** (item : <a href="../../../../org/tbyrne/composure/core/ComposeItem.html" class="type">org.tbyrne.composure.core.ComposeItem</a>) : Bool#####
-
 
 
 

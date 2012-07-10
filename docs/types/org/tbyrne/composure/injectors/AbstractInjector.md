@@ -25,10 +25,10 @@
 
 
 
-
 ##Instance Variables:##
 
 ##### **acceptOwnerTrait**  : Bool#####
+
 
 
 
@@ -38,7 +38,9 @@
 
 
 
+
 ##### **ascendants**  : Bool#####
+
 
 
 
@@ -48,7 +50,9 @@
 
 
 
+
 ##### **interestedTraitType**  : Class&lt;Dynamic&gt;#####
+
 
 
 
@@ -58,7 +62,9 @@
 
 
 
+
 ##### **passThroughInjector**  : Bool#####
+
 
 
 
@@ -68,12 +74,15 @@
 
 
 
+
 ##### **removeHandler**  : Dynamic#####
 
 
 
 
+
 ##### **siblings**  : Bool#####
+
 
 
 
@@ -87,9 +96,7 @@
 
 
 
-
 #####**injectorRemoved** (trait : Dynamic, item : <a href="../../../../org/tbyrne/composure/core/ComposeItem.html" class="type">org.tbyrne.composure.core.ComposeItem</a>) : Void#####
-
 
 
 
@@ -101,16 +108,13 @@
 
 
 
-
 #####**shouldAscend** (item : <a href="../../../../org/tbyrne/composure/core/ComposeItem.html" class="type">org.tbyrne.composure.core.ComposeItem</a>) : Bool#####
 
 
 
 
 
-
 #####**shouldDescend** (item : <a href="../../../../org/tbyrne/composure/core/ComposeItem.html" class="type">org.tbyrne.composure.core.ComposeItem</a>) : Bool#####
-
 
 
 
