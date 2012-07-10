@@ -28,9 +28,7 @@
 
 
 
-> Parameters:
-> * `initTraits` A list of traits to add to this ComposeItem initially.
-
+> Parameters:  `initTraits` A list of traits to add to this ComposeItem initially.
 
 
 
@@ -69,9 +67,7 @@
 
 
 
-> Parameters:
-> * `trait` The trait to add to this item.
-
+> Parameters:  `trait` The trait to add to this item.
 
 
 
@@ -94,9 +90,7 @@
 
 
 
-> Parameters:
-> * `traits` The traits to add to this item.
-
+> Parameters:  `traits` The traits to add to this item.
 
 
 
@@ -147,9 +141,7 @@
 
 
 
-> Parameters:
-> * `TraitType` The type which the returned trait must implement.
-
+> Parameters:  `TraitType` The type which the returned trait must implement.
 
 
 > Returns:
@@ -173,9 +165,7 @@
 
 
 
-> Parameters:
-> * `TraitType` The type which the returned traits must implement. If no type is passed in, all traits are returned.
-
+> Parameters:  `TraitType` The type which the returned traits must implement. If no type is passed in, all traits are returned.
 
 
 > Returns:
@@ -218,9 +208,7 @@
 
 
 
-> Parameters:
-> * `trait` The trait to remove from this item.
-
+> Parameters:  `trait` The trait to remove from this item.
 
 
 
@@ -244,9 +232,7 @@
 
 
 
-> Parameters:
-> * `trait` The list of traits to remove from this item.
-
+> Parameters:  `trait` The list of traits to remove from this item.
 
 
 

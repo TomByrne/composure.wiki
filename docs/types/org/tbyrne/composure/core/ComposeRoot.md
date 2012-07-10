@@ -100,9 +100,7 @@
 
 
 
-> Parameters:
-> * `item` A ComposeItem object to add as a child to this group.
-
+> Parameters:  `item` A ComposeItem object to add as a child to this group.
 
 
 
@@ -217,9 +215,7 @@
 
 
 
-> Parameters:
-> * `TraitType` The type which the returned trait must implement.
-
+> Parameters:  `TraitType` The type which the returned trait must implement.
 
 
 > Returns:
@@ -244,9 +240,7 @@
 
 
 
-> Parameters:
-> * `TraitType` The type which the returned trait must implement.
-
+> Parameters:  `TraitType` The type which the returned trait must implement.
 
 
 > Returns:
@@ -271,9 +265,7 @@
 
 
 
-> Parameters:
-> * `TraitType` The type which the returned trait must implement.
-
+> Parameters:  `TraitType` The type which the returned trait must implement.
 
 
 > Returns:
@@ -298,9 +290,7 @@
 
 
 
-> Parameters:
-> * `TraitType` The type which the returned traits must implement. If no type is passed in, all traits are returned.
-
+> Parameters:  `TraitType` The type which the returned traits must implement. If no type is passed in, all traits are returned.
 
 
 > Returns:
@@ -402,9 +392,7 @@
 
 
 
-> Parameters:
-> * `item` A ComposeItem object to remove as a child from this group.
-
+> Parameters:  `item` A ComposeItem object to remove as a child from this group.
 
 
 
