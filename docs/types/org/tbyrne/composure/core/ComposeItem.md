@@ -96,9 +96,7 @@
 
 
 
-> See:
-> * addTrait
-
+> See:  addTrait
 
 
 
@@ -144,9 +142,7 @@
 > Parameters:  `TraitType` The type which the returned trait must implement.
 
 
-> Returns:
-> * A trait object, returns null if no matching trait is found.
-
+> Returns:  A trait object, returns null if no matching trait is found.
 
 
 
@@ -168,9 +164,7 @@
 > Parameters:  `TraitType` The type which the returned traits must implement. If no type is passed in, all traits are returned.
 
 
-> Returns:
-> * An array of traits, returns null if no matching traits are found. CAUTION: Do not modify the returned Array, for performance reasons, it is passed out by reference and reused internally. 
-
+> Returns:  An array of traits, returns null if no matching traits are found. CAUTION: Do not modify the returned Array, for performance reasons, it is passed out by reference and reused internally. 
 
 
 
@@ -214,9 +208,7 @@
 
 
 
-> See:
-> * addTrait
-
+> See:  addTrait
 
 
 
@@ -238,9 +230,7 @@
 
 
 
-> See:
-> * addTrait
-
+> See:  addTrait
 
 
 

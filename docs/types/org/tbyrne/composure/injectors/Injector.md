@@ -99,7 +99,7 @@
 
 
 #####**injectorAdded** (trait : Dynamic, item : <a href="../../../../org/tbyrne/composure/core/ComposeItem.html" class="type">org.tbyrne.composure.core.ComposeItem</a>) : Void#####
-> Inherited from: **(org.tbyrne.composure.injectors.AbstractInjector)[org.tbyrne.composure.injectors.AbstractInjector]**
+> *Inherited from:* **(org.tbyrne.composure.injectors.AbstractInjector)[org.tbyrne.composure.injectors.AbstractInjector]**
 
 
 
@@ -107,7 +107,7 @@
 
 
 #####**injectorRemoved** (trait : Dynamic, item : <a href="../../../../org/tbyrne/composure/core/ComposeItem.html" class="type">org.tbyrne.composure.core.ComposeItem</a>) : Void#####
-> Inherited from: **(org.tbyrne.composure.injectors.AbstractInjector)[org.tbyrne.composure.injectors.AbstractInjector]**
+> *Inherited from:* **(org.tbyrne.composure.injectors.AbstractInjector)[org.tbyrne.composure.injectors.AbstractInjector]**
 
 
 
@@ -115,7 +115,7 @@
 
 
 #####**isInterestedIn** (trait : Dynamic) : Bool#####
-> Overrides: **org.tbyrne.composure.injectors.AbstractInjector**
+> *Overrides:* **org.tbyrne.composure.injectors.AbstractInjector**
 
 
 
@@ -123,7 +123,7 @@
 
 
 #####**shouldAscend** (item : <a href="../../../../org/tbyrne/composure/core/ComposeItem.html" class="type">org.tbyrne.composure.core.ComposeItem</a>) : Bool#####
-> Overrides: **org.tbyrne.composure.injectors.AbstractInjector**
+> *Overrides:* **org.tbyrne.composure.injectors.AbstractInjector**
 
 
 
@@ -131,7 +131,7 @@
 
 
 #####**shouldDescend** (item : <a href="../../../../org/tbyrne/composure/core/ComposeItem.html" class="type">org.tbyrne.composure.core.ComposeItem</a>) : Bool#####
-> Overrides: **org.tbyrne.composure.injectors.AbstractInjector**
+> *Overrides:* **org.tbyrne.composure.injectors.AbstractInjector**
 
 
 
