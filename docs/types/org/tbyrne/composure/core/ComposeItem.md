@@ -28,9 +28,9 @@
 
 
 
-
 > Parameters:
 > * `initTraits` A list of traits to add to this ComposeItem initially.
+
 
 
 
@@ -48,15 +48,12 @@
 ##### **parentItem** (getParentItem,setParentItem) : <a href="../../../../org/tbyrne/composure/core/ComposeGroup.html" class="type">ComposeGroup</a>#####
 
 
-
 > ```hx 
 	  The ComposeGroup to which this item is added, if this is the root 'parentItem' will be a self-reference.
 	  This value is set automatically and shouldn't be manually changed.
 
 > ```
-
 ##### **root** (getRoot,null) : <a href="../../../../org/tbyrne/composure/core/ComposeRoot.html" class="type">ComposeRoot</a>#####
-
 
 
 > ```hx 
@@ -64,18 +61,11 @@
 	  This value is set automatically and shouldn't be manually changed.
 
 > ```
-
 ##Instance Methods:##
 
 
 #####**addTrait** (trait : Dynamic) : Void#####
 
-> ```hx 
-	  Adds a trait to this item. Any type of object can be added, but if it implements ITrait
-	  it will have access to more information about the item and it's other traits. If, for structural reasons,
-	  it is inconvenient to implement ITrait, the object can expose a method called 'getProxiedTrait()' which should
-	  return an ITrait object to operate as it's proxy regarding other traits etc.
-> ```
 
 
 
@@ -92,12 +82,15 @@
 
 
 
+> ```hx 
+	  Adds a trait to this item. Any type of object can be added, but if it implements ITrait
+	  it will have access to more information about the item and it's other traits. If, for structural reasons,
+	  it is inconvenient to implement ITrait, the object can expose a method called 'getProxiedTrait()' which should
+	  return an ITrait object to operate as it's proxy regarding other traits etc.
+> ```
 
 #####**addTraits** (traits : Array&lt;Dynamic&gt;) : Void#####
 
-> ```hx 
-	  Adds multiple traits to this item.
-> ```
 
 
 
@@ -118,16 +111,12 @@
 
 
 
+> ```hx 
+	  Adds multiple traits to this item.
+> ```
 
 #####**callForTraits** &lt;TraitType&gt;(func : <a href="../../../../org/tbyrne/composure/core/ComposeItem.html" class="type">ComposeItem</a> -> callForTraits.TraitType -> Void, ?TraitType : Class&lt;callForTraits.TraitType&gt;) : Void#####
 
-> ```hx 
-	  Calls a function once for each trait that matches a certain type. The ComposeItem and
-	  trait are passed through as arguments. A function should have a signature like:<br/>
-	  <code>
-	  function myTraitFunction(item:ComposeItem, trait:ITrait):Void;
-	  </code>
-> ```
 
 
 
@@ -145,12 +134,16 @@
 
 
 
+> ```hx 
+	  Calls a function once for each trait that matches a certain type. The ComposeItem and
+	  trait are passed through as arguments. A function should have a signature like:<br/>
+	  <code>
+	  function myTraitFunction(item:ComposeItem, trait:ITrait):Void;
+	  </code>
+> ```
 
 #####**getTrait** &lt;TraitType&gt;(TraitType : Class&lt;getTrait.TraitType&gt;) : getTrait.TraitType#####
 
-> ```hx 
-	  Gets the first trait of a certain type.
-> ```
 
 
 
@@ -171,12 +164,12 @@
 
 
 
+> ```hx 
+	  Gets the first trait of a certain type.
+> ```
 
 #####**getTraits** &lt;TraitType&gt;(?TraitType : Class&lt;getTraits.TraitType&gt;) : Array&lt;getTraits.TraitType&gt;#####
 
-> ```hx 
-	  Gets a list of traits of a certain type.
-> ```
 
 
 
@@ -197,31 +190,31 @@
 
 
 
+> ```hx 
+	  Gets a list of traits of a certain type.
+> ```
 
 #####**removeAllTraits** () : Void#####
+
+
+
+
+
+
+
+
+
+
+
+
 
 > ```hx 
 	  Removes all traits from this item.
 
 > ```
 
-
-
-
-
-
-
-
-
-
-
-
-
 #####**removeTrait** (trait : Dynamic) : Void#####
 
-> ```hx 
-	  Removes a trait from this item.
-> ```
 
 
 
@@ -242,12 +235,12 @@
 
 
 
+> ```hx 
+	  Removes a trait from this item.
+> ```
 
 #####**removeTraits** (traits : Array&lt;Dynamic&gt;) : Void#####
 
-> ```hx 
-	  Removes a list of traits from this item.
-> ```
 
 
 
@@ -268,4 +261,7 @@
 
 
 
+> ```hx 
+	  Removes a list of traits from this item.
+> ```
 
