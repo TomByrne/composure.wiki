@@ -28,7 +28,7 @@
 
 
 
-> Parameters:  `initTraits` A list of traits to add to this ComposeItem initially.
+> *Parameters:*  `initTraits` A list of traits to add to this ComposeItem initially.
 
 
 
@@ -67,7 +67,7 @@
 
 
 
-> Parameters:  `trait` The trait to add to this item.
+> *Parameters:*  `trait` The trait to add to this item.
 
 
 
@@ -90,13 +90,13 @@
 
 
 
-> Parameters:  `traits` The traits to add to this item.
+> *Parameters:*  `traits` The traits to add to this item.
 
 
 
 
 
-> See:  addTrait
+> *See:*  addTrait
 
 
 
@@ -112,7 +112,7 @@
 
 
 
-> Parameters:
+> *Parameters:*
 > * `func` The function to call.
 > * `TraitType` The type which the returned traits must implement. If no type is passed in, the function is called for all traits. 
 
@@ -139,10 +139,10 @@
 
 
 
-> Parameters:  `TraitType` The type which the returned trait must implement.
+> *Parameters:*  `TraitType` The type which the returned trait must implement.
 
 
-> Returns:  A trait object, returns null if no matching trait is found.
+> *Returns:*  A trait object, returns null if no matching trait is found.
 
 
 
@@ -161,10 +161,10 @@
 
 
 
-> Parameters:  `TraitType` The type which the returned traits must implement. If no type is passed in, all traits are returned.
+> *Parameters:*  `TraitType` The type which the returned traits must implement. If no type is passed in, all traits are returned.
 
 
-> Returns:  An array of traits, returns null if no matching traits are found. CAUTION: Do not modify the returned Array, for performance reasons, it is passed out by reference and reused internally. 
+> *Returns:*  An array of traits, returns null if no matching traits are found. CAUTION: Do not modify the returned Array, for performance reasons, it is passed out by reference and reused internally. 
 
 
 
@@ -202,13 +202,13 @@
 
 
 
-> Parameters:  `trait` The trait to remove from this item.
+> *Parameters:*  `trait` The trait to remove from this item.
 
 
 
 
 
-> See:  addTrait
+> *See:*  addTrait
 
 
 
@@ -224,13 +224,13 @@
 
 
 
-> Parameters:  `trait` The list of traits to remove from this item.
+> *Parameters:*  `trait` The list of traits to remove from this item.
 
 
 
 
 
-> See:  addTrait
+> *See:*  addTrait
 
 
 

@@ -36,7 +36,7 @@
 ##Instance Variables:##
 
 ##### **parentItem** (getParentItem,setParentItem) : <a href="../../../../org/tbyrne/composure/core/ComposeGroup.html" class="type">ComposeGroup</a>#####
-> Inherited from (org.tbyrne.composure.core.ComposeItem)[org.tbyrne.composure.core.ComposeItem]
+> *Inherited from:* org.tbyrne.composure.core.ComposeItem
 
 > ```hx 
 	  The ComposeGroup to which this item is added, if this is the root 'parentItem' will be a self-reference.
@@ -44,7 +44,7 @@
 
 > ```
 ##### **root** (getRoot,null) : <a href="../../../../org/tbyrne/composure/core/ComposeRoot.html" class="type">ComposeRoot</a>#####
-> Inherited from (org.tbyrne.composure.core.ComposeItem)[org.tbyrne.composure.core.ComposeItem]
+> *Inherited from:* org.tbyrne.composure.core.ComposeItem
 
 > ```hx 
 	  The ComposeRoot which is the top-level parent, if this is the root 'root' will be a self-reference.
@@ -55,7 +55,7 @@
 
 
 #####**addAscendingInjector** (injector : <a href="../../../../org/tbyrne/composure/injectors/IInjector.html" class="type">org.tbyrne.composure.injectors.IInjector</a>) : Void#####
-> *Inherited from:* **(org.tbyrne.composure.core.ComposeGroup)[org.tbyrne.composure.core.ComposeGroup]**
+> *Inherited from:* **org.tbyrne.composure.core.ComposeGroup**
 
 
 
@@ -75,7 +75,7 @@
 > ```
 
 #####**addChildTrait** (trait : Dynamic) : Void#####
-> *Inherited from:* **(org.tbyrne.composure.core.ComposeGroup)[org.tbyrne.composure.core.ComposeGroup]**
+> *Inherited from:* **org.tbyrne.composure.core.ComposeGroup**
 
 
 
@@ -95,12 +95,12 @@
 > ```
 
 #####**addItem** (item : <a href="../../../../org/tbyrne/composure/core/ComposeItem.html" class="type">ComposeItem</a>) : Void#####
-> *Inherited from:* **(org.tbyrne.composure.core.ComposeGroup)[org.tbyrne.composure.core.ComposeGroup]**
+> *Inherited from:* **org.tbyrne.composure.core.ComposeGroup**
 
 
 
 
-> Parameters:  `item` A ComposeItem object to add as a child to this group.
+> *Parameters:*  `item` A ComposeItem object to add as a child to this group.
 
 
 
@@ -116,7 +116,7 @@
 > ```
 
 #####**addTrait** (trait : Dynamic) : Void#####
-> *Inherited from:* **(org.tbyrne.composure.core.ComposeGroup)[org.tbyrne.composure.core.ComposeGroup]**
+> *Inherited from:* **org.tbyrne.composure.core.ComposeGroup**
 
 
 
@@ -133,7 +133,7 @@
 
 
 #####**addTraits** (traits : Array&lt;Dynamic&gt;) : Void#####
-> *Inherited from:* **(org.tbyrne.composure.core.ComposeGroup)[org.tbyrne.composure.core.ComposeGroup]**
+> *Inherited from:* **org.tbyrne.composure.core.ComposeGroup**
 
 
 
@@ -150,12 +150,12 @@
 
 
 #####**callForDescTraits** &lt;TraitType&gt;(func : <a href="../../../../org/tbyrne/composure/core/ComposeItem.html" class="type">ComposeItem</a> -> Dynamic -> Void, ?TraitType : Class&lt;callForDescTraits.TraitType&gt;) : Void#####
-> *Inherited from:* **(org.tbyrne.composure.core.ComposeGroup)[org.tbyrne.composure.core.ComposeGroup]**
+> *Inherited from:* **org.tbyrne.composure.core.ComposeGroup**
 
 
 
 
-> Parameters:
+> *Parameters:*
 > * `func` The function to call.
 > * `TraitType` The type which the returned traits must implement. If no type is passed in, the function is called for all traits. 
 
@@ -164,7 +164,7 @@
 
 
 
-> See:  callForTraits
+> *See:*  callForTraits
 
 
 
@@ -180,12 +180,12 @@
 > ```
 
 #####**callForTraits** &lt;TraitType&gt;(func : <a href="../../../../org/tbyrne/composure/core/ComposeItem.html" class="type">ComposeItem</a> -> callForTraits.TraitType -> Void, ?TraitType : Class&lt;callForTraits.TraitType&gt;) : Void#####
-> *Inherited from:* **(org.tbyrne.composure.core.ComposeItem)[org.tbyrne.composure.core.ComposeItem]**
+> *Inherited from:* **org.tbyrne.composure.core.ComposeItem**
 
 
 
 
-> Parameters:
+> *Parameters:*
 > * `func` The function to call.
 > * `TraitType` The type which the returned traits must implement. If no type is passed in, the function is called for all traits. 
 
@@ -208,15 +208,15 @@
 > ```
 
 #####**getDescTrait** &lt;TraitType&gt;(TraitType : Class&lt;getDescTrait.TraitType&gt;) : getDescTrait.TraitType#####
-> *Inherited from:* **(org.tbyrne.composure.core.ComposeGroup)[org.tbyrne.composure.core.ComposeGroup]**
+> *Inherited from:* **org.tbyrne.composure.core.ComposeGroup**
 
 
 
 
-> Parameters:  `TraitType` The type which the returned trait must implement.
+> *Parameters:*  `TraitType` The type which the returned trait must implement.
 
 
-> Returns:  A trait object, returns null if no matching trait is found.
+> *Returns:*  A trait object, returns null if no matching trait is found.
 
 
 
@@ -231,15 +231,15 @@
 > ```
 
 #####**getDescTraits** &lt;TraitType&gt;(?TraitType : Class&lt;getDescTraits.TraitType&gt;) : Array&lt;getDescTraits.TraitType&gt;#####
-> *Inherited from:* **(org.tbyrne.composure.core.ComposeGroup)[org.tbyrne.composure.core.ComposeGroup]**
+> *Inherited from:* **org.tbyrne.composure.core.ComposeGroup**
 
 
 
 
-> Parameters:  `TraitType` The type which the returned trait must implement.
+> *Parameters:*  `TraitType` The type which the returned trait must implement.
 
 
-> Returns:  A trait object, returns null if no matching trait is found.
+> *Returns:*  A trait object, returns null if no matching trait is found.
 
 
 
@@ -254,15 +254,15 @@
 > ```
 
 #####**getTrait** &lt;TraitType&gt;(TraitType : Class&lt;getTrait.TraitType&gt;) : getTrait.TraitType#####
-> *Inherited from:* **(org.tbyrne.composure.core.ComposeItem)[org.tbyrne.composure.core.ComposeItem]**
+> *Inherited from:* **org.tbyrne.composure.core.ComposeItem**
 
 
 
 
-> Parameters:  `TraitType` The type which the returned trait must implement.
+> *Parameters:*  `TraitType` The type which the returned trait must implement.
 
 
-> Returns:  A trait object, returns null if no matching trait is found.
+> *Returns:*  A trait object, returns null if no matching trait is found.
 
 
 
@@ -277,15 +277,15 @@
 > ```
 
 #####**getTraits** &lt;TraitType&gt;(?TraitType : Class&lt;getTraits.TraitType&gt;) : Array&lt;getTraits.TraitType&gt;#####
-> *Inherited from:* **(org.tbyrne.composure.core.ComposeItem)[org.tbyrne.composure.core.ComposeItem]**
+> *Inherited from:* **org.tbyrne.composure.core.ComposeItem**
 
 
 
 
-> Parameters:  `TraitType` The type which the returned traits must implement. If no type is passed in, all traits are returned.
+> *Parameters:*  `TraitType` The type which the returned traits must implement. If no type is passed in, all traits are returned.
 
 
-> Returns:  An array of traits, returns null if no matching traits are found. CAUTION: Do not modify the returned Array, for performance reasons, it is passed out by reference and reused internally. 
+> *Returns:*  An array of traits, returns null if no matching traits are found. CAUTION: Do not modify the returned Array, for performance reasons, it is passed out by reference and reused internally. 
 
 
 
@@ -300,7 +300,7 @@
 > ```
 
 #####**removeAllItem** () : Void#####
-> *Inherited from:* **(org.tbyrne.composure.core.ComposeGroup)[org.tbyrne.composure.core.ComposeGroup]**
+> *Inherited from:* **org.tbyrne.composure.core.ComposeGroup**
 
 
 
@@ -320,7 +320,7 @@
 > ```
 
 #####**removeAllTraits** () : Void#####
-> *Inherited from:* **(org.tbyrne.composure.core.ComposeGroup)[org.tbyrne.composure.core.ComposeGroup]**
+> *Inherited from:* **org.tbyrne.composure.core.ComposeGroup**
 
 
 
@@ -337,7 +337,7 @@
 
 
 #####**removeAscendingInjector** (injector : <a href="../../../../org/tbyrne/composure/injectors/IInjector.html" class="type">org.tbyrne.composure.injectors.IInjector</a>) : Void#####
-> *Inherited from:* **(org.tbyrne.composure.core.ComposeGroup)[org.tbyrne.composure.core.ComposeGroup]**
+> *Inherited from:* **org.tbyrne.composure.core.ComposeGroup**
 
 
 
@@ -357,7 +357,7 @@
 > ```
 
 #####**removeChildTrait** (trait : Dynamic) : Void#####
-> *Inherited from:* **(org.tbyrne.composure.core.ComposeGroup)[org.tbyrne.composure.core.ComposeGroup]**
+> *Inherited from:* **org.tbyrne.composure.core.ComposeGroup**
 
 
 
@@ -377,12 +377,12 @@
 > ```
 
 #####**removeItem** (item : <a href="../../../../org/tbyrne/composure/core/ComposeItem.html" class="type">ComposeItem</a>) : Void#####
-> *Inherited from:* **(org.tbyrne.composure.core.ComposeGroup)[org.tbyrne.composure.core.ComposeGroup]**
+> *Inherited from:* **org.tbyrne.composure.core.ComposeGroup**
 
 
 
 
-> Parameters:  `item` A ComposeItem object to remove as a child from this group.
+> *Parameters:*  `item` A ComposeItem object to remove as a child from this group.
 
 
 
@@ -398,7 +398,7 @@
 > ```
 
 #####**removeTrait** (trait : Dynamic) : Void#####
-> *Inherited from:* **(org.tbyrne.composure.core.ComposeGroup)[org.tbyrne.composure.core.ComposeGroup]**
+> *Inherited from:* **org.tbyrne.composure.core.ComposeGroup**
 
 
 
@@ -415,7 +415,7 @@
 
 
 #####**removeTraits** (traits : Array&lt;Dynamic&gt;) : Void#####
-> *Inherited from:* **(org.tbyrne.composure.core.ComposeGroup)[org.tbyrne.composure.core.ComposeGroup]**
+> *Inherited from:* **org.tbyrne.composure.core.ComposeGroup**
 
 
 

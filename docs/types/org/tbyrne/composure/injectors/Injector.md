@@ -32,11 +32,11 @@
 ##Instance Variables:##
 
 ##### **acceptOwnerTrait**  : Bool#####
-> Inherited from (org.tbyrne.composure.injectors.AbstractInjector)[org.tbyrne.composure.injectors.AbstractInjector]
+> *Inherited from:* org.tbyrne.composure.injectors.AbstractInjector
 
 
 ##### **addHandler**  : Dynamic#####
-> Inherited from (org.tbyrne.composure.injectors.AbstractInjector)[org.tbyrne.composure.injectors.AbstractInjector]
+> *Inherited from:* org.tbyrne.composure.injectors.AbstractInjector
 
 
 ##### **additionalTraits**  : Array&lt;Class&lt;Dynamic&gt;&gt;#####
@@ -44,15 +44,15 @@
 
 
 ##### **ascendants**  : Bool#####
-> Inherited from (org.tbyrne.composure.injectors.AbstractInjector)[org.tbyrne.composure.injectors.AbstractInjector]
+> *Inherited from:* org.tbyrne.composure.injectors.AbstractInjector
 
 
 ##### **descendants**  : Bool#####
-> Inherited from (org.tbyrne.composure.injectors.AbstractInjector)[org.tbyrne.composure.injectors.AbstractInjector]
+> *Inherited from:* org.tbyrne.composure.injectors.AbstractInjector
 
 
 ##### **interestedTraitType**  : Class&lt;Dynamic&gt;#####
-> Inherited from (org.tbyrne.composure.injectors.AbstractInjector)[org.tbyrne.composure.injectors.AbstractInjector]
+> *Inherited from:* org.tbyrne.composure.injectors.AbstractInjector
 
 
 ##### **matchProps**  : Hash&lt;Dynamic&gt;#####
@@ -64,23 +64,23 @@
 
 
 ##### **ownerTrait**  : Dynamic#####
-> Inherited from (org.tbyrne.composure.injectors.AbstractInjector)[org.tbyrne.composure.injectors.AbstractInjector]
+> *Inherited from:* org.tbyrne.composure.injectors.AbstractInjector
 
 
 ##### **passThroughInjector**  : Bool#####
-> Inherited from (org.tbyrne.composure.injectors.AbstractInjector)[org.tbyrne.composure.injectors.AbstractInjector]
+> *Inherited from:* org.tbyrne.composure.injectors.AbstractInjector
 
 
 ##### **passThroughItem**  : Bool#####
-> Inherited from (org.tbyrne.composure.injectors.AbstractInjector)[org.tbyrne.composure.injectors.AbstractInjector]
+> *Inherited from:* org.tbyrne.composure.injectors.AbstractInjector
 
 
 ##### **removeHandler**  : Dynamic#####
-> Inherited from (org.tbyrne.composure.injectors.AbstractInjector)[org.tbyrne.composure.injectors.AbstractInjector]
+> *Inherited from:* org.tbyrne.composure.injectors.AbstractInjector
 
 
 ##### **siblings**  : Bool#####
-> Inherited from (org.tbyrne.composure.injectors.AbstractInjector)[org.tbyrne.composure.injectors.AbstractInjector]
+> *Inherited from:* org.tbyrne.composure.injectors.AbstractInjector
 
 
 ##### **stopAscendingAt**  : <a href="../../../../org/tbyrne/composure/core/ComposeItem.html" class="type">org.tbyrne.composure.core.ComposeItem</a> -> <a href="../../../../org/tbyrne/composure/injectors/Injector.html" class="type">Injector</a> -> Bool#####
@@ -99,7 +99,7 @@
 
 
 #####**injectorAdded** (trait : Dynamic, item : <a href="../../../../org/tbyrne/composure/core/ComposeItem.html" class="type">org.tbyrne.composure.core.ComposeItem</a>) : Void#####
-> *Inherited from:* **(org.tbyrne.composure.injectors.AbstractInjector)[org.tbyrne.composure.injectors.AbstractInjector]**
+> *Inherited from:* **org.tbyrne.composure.injectors.AbstractInjector**
 
 
 
@@ -107,7 +107,7 @@
 
 
 #####**injectorRemoved** (trait : Dynamic, item : <a href="../../../../org/tbyrne/composure/core/ComposeItem.html" class="type">org.tbyrne.composure.core.ComposeItem</a>) : Void#####
-> *Inherited from:* **(org.tbyrne.composure.injectors.AbstractInjector)[org.tbyrne.composure.injectors.AbstractInjector]**
+> *Inherited from:* **org.tbyrne.composure.injectors.AbstractInjector**
 
 
 

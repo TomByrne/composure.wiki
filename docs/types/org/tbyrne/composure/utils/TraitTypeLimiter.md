@@ -40,11 +40,11 @@
 ##Instance Variables:##
 
 ##### **group** (default,null) : <a href="../../../../org/tbyrne/composure/core/ComposeGroup.html" class="type">org.tbyrne.composure.core.ComposeGroup</a>#####
-> Inherited from (org.tbyrne.composure.traits.AbstractTrait)[org.tbyrne.composure.traits.AbstractTrait]
+> *Inherited from:* org.tbyrne.composure.traits.AbstractTrait
 
 
 ##### **item** (default,set_item) : <a href="../../../../org/tbyrne/composure/core/ComposeItem.html" class="type">org.tbyrne.composure.core.ComposeItem</a>#####
-> Inherited from (org.tbyrne.composure.traits.AbstractTrait)[org.tbyrne.composure.traits.AbstractTrait]
+> *Inherited from:* org.tbyrne.composure.traits.AbstractTrait
 
 
 ##### **maxCount** (default,set_maxCount) : Int#####
@@ -59,7 +59,7 @@
 
 
 #####**addInjector** (injector : <a href="../../../../org/tbyrne/composure/injectors/IInjector.html" class="type">org.tbyrne.composure.injectors.IInjector</a>) : Void#####
-> *Inherited from:* **(org.tbyrne.composure.traits.AbstractTrait)[org.tbyrne.composure.traits.AbstractTrait]**
+> *Inherited from:* **org.tbyrne.composure.traits.AbstractTrait**
 
 
 
@@ -67,7 +67,7 @@
 
 
 #####**getInjectors** () : Array&lt;<a href="../../../../org/tbyrne/composure/injectors/IInjector.html" class="type">org.tbyrne.composure.injectors.IInjector</a>&gt;#####
-> *Inherited from:* **(org.tbyrne.composure.traits.AbstractTrait)[org.tbyrne.composure.traits.AbstractTrait]**
+> *Inherited from:* **org.tbyrne.composure.traits.AbstractTrait**
 
 
 
@@ -75,7 +75,7 @@
 
 
 #####**removeInjector** (injector : <a href="../../../../org/tbyrne/composure/injectors/IInjector.html" class="type">org.tbyrne.composure.injectors.IInjector</a>) : Void#####
-> *Inherited from:* **(org.tbyrne.composure.traits.AbstractTrait)[org.tbyrne.composure.traits.AbstractTrait]**
+> *Inherited from:* **org.tbyrne.composure.traits.AbstractTrait**
 
 
 
