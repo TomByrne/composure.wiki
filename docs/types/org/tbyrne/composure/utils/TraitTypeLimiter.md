@@ -27,7 +27,7 @@
   information from the new trait.<br/>
   Typically this class is used when the end user has control over trait structures
   to enforce certain rules.
-```
+> ```
 
 
 ##Constructor:##
