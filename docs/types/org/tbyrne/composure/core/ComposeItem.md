@@ -96,7 +96,7 @@
 
 
 
-> *See:*  addTrait
+> *See:*  `addTrait`
 
 
 
@@ -208,7 +208,7 @@
 
 
 
-> *See:*  addTrait
+> *See:*  `addTrait`
 
 
 
@@ -230,7 +230,7 @@
 
 
 
-> *See:*  addTrait
+> *See:*  `addTrait`
 
 
 
