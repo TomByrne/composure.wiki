@@ -4,11 +4,7 @@
 
 > Type: **enum**
 
-
-
 > Defined in: **org.tbyrne.composure.utils.TraitTypeLimiter**
-
-
 
 
 
@@ -20,11 +16,7 @@
 
 
 
-
-
 #####**FirstInLastOut**#####
-
-
 
 
 

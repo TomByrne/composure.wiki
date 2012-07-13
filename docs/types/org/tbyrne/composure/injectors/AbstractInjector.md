@@ -1,19 +1,13 @@
-> Classpath: **org.tbyrne.composure.injectors.AbstractInjector**
+*Classpath:* **org.tbyrne.composure.injectors.AbstractInjector**
 
 
 
-> Type: **class**
+> *Type:* **class**
 
-
-
-
-
-> Implements:
+> *Implements:*
 * **[org.tbyrne.composure.injectors.IInjector](IInjector)**
 
-
-
-> Subclasses: **org.tbyrne.composure.injectors.Injector**
+> *Subclasses:* **org.tbyrne.composure.injectors.Injector**
 
 
 
@@ -21,8 +15,6 @@
 
 ##Constructor:##
 #####**new**(interestedTraitType : Class&lt;Dynamic&gt;, addHandler : Dynamic, removeHandler : Dynamic, ?siblings : Bool, ?descendants : Bool, ?ascendants : Bool)#####
-
-
 
 
 
@@ -76,11 +68,7 @@
 
 
 
-
-
 #####**injectorRemoved** (trait : Dynamic, item : <a href="../../../../org/tbyrne/composure/core/ComposeItem.html" class="type">org.tbyrne.composure.core.ComposeItem</a>) : Void#####
-
-
 
 
 
@@ -90,18 +78,12 @@
 
 
 
-
-
 #####**shouldAscend** (item : <a href="../../../../org/tbyrne/composure/core/ComposeItem.html" class="type">org.tbyrne.composure.core.ComposeItem</a>) : Bool#####
 
 
 
 
-
-
 #####**shouldDescend** (item : <a href="../../../../org/tbyrne/composure/core/ComposeItem.html" class="type">org.tbyrne.composure.core.ComposeItem</a>) : Bool#####
-
-
 
 
 

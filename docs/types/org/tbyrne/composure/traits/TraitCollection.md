@@ -1,25 +1,19 @@
-> Classpath: **org.tbyrne.composure.traits.TraitCollection**
-
-
-
-> Type: **class**
-
-
-
-
-
-
-> hx 
+*Classpath:* **org.tbyrne.composure.traits.TraitCollection**
+<p>
   The TraitCollection holds a collection of traits and has the
   ability to compare them to a collection of injectors. This is
   used internally in Composure.
+
+</p>
+
+
+
+> *Type:* **class**
 
 
 
 ##Constructor:##
 #####**new**()#####
-
-
 
 
 
@@ -45,11 +39,7 @@
 
 
 
-
-
 #####**callForTraits** &lt;TraitType&gt;(func : Dynamic, matchType : Class&lt;callForTraits.TraitType&gt;, thisObj : <a href="../../../../org/tbyrne/composure/core/ComposeItem.html" class="type">org.tbyrne.composure.core.ComposeItem</a>, ?params : Array&lt;Dynamic&gt;, ?collectReturns : Array&lt;Dynamic&gt;) : Void#####
-
-
 
 
 
@@ -59,11 +49,7 @@
 
 
 
-
-
 #####**getTraits** &lt;TraitType&gt;(?TraitType : Class&lt;getTraits.TraitType&gt;) : Array&lt;getTraits.TraitType&gt;#####
-
-
 
 
 
@@ -73,11 +59,7 @@
 
 
 
-
-
 #####**validateCache** &lt;TraitType&gt;(matchType : Class&lt;validateCache.TraitType&gt;) : <a href="../../../../org/tbyrne/composure/traits/_TraitCollection/TraitTypeCache.html" class="type">org.tbyrne.composure.traits._TraitCollection.TraitTypeCache</a>&lt;validateCache.TraitType&gt;#####
-
-
 
 
 

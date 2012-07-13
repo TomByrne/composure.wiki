@@ -1,16 +1,10 @@
-> Classpath: **org.tbyrne.composure.utils.ITransmittableTrait**
+*Classpath:* **org.tbyrne.composure.utils.ITransmittableTrait**
 
 
 
-> Type: **interface**
+> *Type:* **interface**
 
-
-
-
-> Defined in: **org.tbyrne.composure.utils.TraitTypeLimiter**
-
-
-
+> *Defined in:* **org.tbyrne.composure.utils.TraitTypeLimiter**
 
 
 
@@ -19,8 +13,6 @@
 
 
 #####**transmitFrom** (trait : Dynamic) : Void#####
-
-
 
 
 
