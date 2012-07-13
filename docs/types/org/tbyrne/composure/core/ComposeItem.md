@@ -13,7 +13,6 @@
 
 
 
-> Comments:
 > ```hx 
   ComposeItem forms is the base class of all conceptual items in Composure.
   It allows traits to be added and removed.<br/>
@@ -51,6 +50,7 @@
 	  This value is set automatically and shouldn't be manually changed.
 
 > ```
+
 ##### **root** (getRoot,null) : <a href="../../../../org/tbyrne/composure/core/ComposeRoot.html" class="type">ComposeRoot</a>#####
 
 
@@ -59,6 +59,7 @@
 	  This value is set automatically and shouldn't be manually changed.
 
 > ```
+
 ##Instance Methods:##
 
 
@@ -85,6 +86,7 @@
 	  return an ITrait object to operate as it's proxy regarding other traits etc.
 > ```
 
+
 #####**addTraits** (traits : Array&lt;Dynamic&gt;) : Void#####
 
 
@@ -106,6 +108,7 @@
 > ```hx 
 	  Adds multiple traits to this item.
 > ```
+
 
 #####**callForTraits** &lt;TraitType&gt;(func : <a href="../../../../org/tbyrne/composure/core/ComposeItem.html" class="type">ComposeItem</a> -> callForTraits.TraitType -> Void, ?TraitType : Class&lt;callForTraits.TraitType&gt;) : Void#####
 
@@ -134,6 +137,7 @@
 	  </code>
 > ```
 
+
 #####**getTrait** &lt;TraitType&gt;(TraitType : Class&lt;getTrait.TraitType&gt;) : getTrait.TraitType#####
 
 
@@ -155,6 +159,7 @@
 > ```hx 
 	  Gets the first trait of a certain type.
 > ```
+
 
 #####**getTraits** &lt;TraitType&gt;(?TraitType : Class&lt;getTraits.TraitType&gt;) : Array&lt;getTraits.TraitType&gt;#####
 
@@ -178,6 +183,7 @@
 	  Gets a list of traits of a certain type.
 > ```
 
+
 #####**removeAllTraits** () : Void#####
 
 
@@ -196,6 +202,7 @@
 	  Removes all traits from this item.
 
 > ```
+
 
 #####**removeTrait** (trait : Dynamic) : Void#####
 
@@ -219,6 +226,7 @@
 	  Removes a trait from this item.
 > ```
 
+
 #####**removeTraits** (traits : Array&lt;Dynamic&gt;) : Void#####
 
 
@@ -240,4 +248,5 @@
 > ```hx 
 	  Removes a list of traits from this item.
 > ```
+
 

@@ -16,7 +16,6 @@
 
 
 
-> Comments:
 > ```hx 
   TraitTypeLimiter is used to restrict the amount of a certain type of trait
   which can be added to a certain item. It could be used, for example, to limit the
