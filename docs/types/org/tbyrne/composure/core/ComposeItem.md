@@ -1,4 +1,4 @@
-*Classpath:* **org.tbyrne.composure.core.ComposeItem**
+**org.tbyrne.composure.core.ComposeItem**
 <p>
   ComposeItem forms is the base class of all conceptual items in Composure.
   It allows traits to be added and removed.<br/>

@@ -1,4 +1,4 @@
-*Classpath:* **org.tbyrne.composure.traits.ITrait**
+**org.tbyrne.composure.traits.ITrait**
 <p>
   ITrait can be implemented by traits to give them access to the item
   to which they are added. It also allows traits to return a list of

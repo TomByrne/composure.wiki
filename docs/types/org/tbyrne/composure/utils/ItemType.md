@@ -1,11 +1,10 @@
-> Classpath: **org.tbyrne.composure.utils.ItemType**
+**org.tbyrne.composure.utils.ItemType**
 
 
 
-> Type: **enum**
+> *Type:* **enum**
 
-> Defined in: **org.tbyrne.composure.utils.GenerationChecker**
-
+> *Defined in:* **org.tbyrne.composure.utils.GenerationChecker**
 
 
 

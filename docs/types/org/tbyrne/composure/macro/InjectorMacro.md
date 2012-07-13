@@ -1,4 +1,4 @@
-*Classpath:* **org.tbyrne.composure.macro.InjectorMacro**
+**org.tbyrne.composure.macro.InjectorMacro**
 <p>
   The InjectorMacro is used to convert inject metadata into IInjector objects.
   It gets run at compile-time using the build metadata:<br/>

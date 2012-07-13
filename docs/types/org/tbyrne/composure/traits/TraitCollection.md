@@ -1,4 +1,4 @@
-*Classpath:* **org.tbyrne.composure.traits.TraitCollection**
+**org.tbyrne.composure.traits.TraitCollection**
 <p>
   The TraitCollection holds a collection of traits and has the
   ability to compare them to a collection of injectors. This is

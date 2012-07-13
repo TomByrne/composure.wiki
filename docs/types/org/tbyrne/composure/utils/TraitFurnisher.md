@@ -1,4 +1,4 @@
-*Classpath:* **org.tbyrne.composure.utils.TraitFurnisher**
+**org.tbyrne.composure.utils.TraitFurnisher**
 <p>
   The TraitFurnisher class is used to add traits to an item in response
   to a certain type of trait being added to the item.<br/>

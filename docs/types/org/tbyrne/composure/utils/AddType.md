@@ -1,11 +1,10 @@
-> Classpath: **org.tbyrne.composure.utils.AddType**
+**org.tbyrne.composure.utils.AddType**
 
 
 
-> Type: **enum**
+> *Type:* **enum**
 
-> Defined in: **org.tbyrne.composure.utils.TraitFurnisher**
-
+> *Defined in:* **org.tbyrne.composure.utils.TraitFurnisher**
 
 
 

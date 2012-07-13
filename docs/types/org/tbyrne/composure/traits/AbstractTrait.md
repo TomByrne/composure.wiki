@@ -1,4 +1,4 @@
-*Classpath:* **org.tbyrne.composure.traits.AbstractTrait**
+**org.tbyrne.composure.traits.AbstractTrait**
 <p>
   The AbstractTrait class can be extended by any trait to gain access
   to the trait to which it is added. It also allows traits to access

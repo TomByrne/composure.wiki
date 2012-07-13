@@ -1,4 +1,4 @@
-*Classpath:* **org.tbyrne.composure.utils.TraitTypeLimiter**
+**org.tbyrne.composure.utils.TraitTypeLimiter**
 <p>
   TraitTypeLimiter is used to restrict the amount of a certain type of trait
   which can be added to a certain item. It could be used, for example, to limit the

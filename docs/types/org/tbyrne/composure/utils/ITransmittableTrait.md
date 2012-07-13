@@ -1,4 +1,4 @@
-*Classpath:* **org.tbyrne.composure.utils.ITransmittableTrait**
+**org.tbyrne.composure.utils.ITransmittableTrait**
 
 
 

@@ -1,4 +1,4 @@
-*Classpath:* **org.tbyrne.composure.utils.GenerationChecker**
+**org.tbyrne.composure.utils.GenerationChecker**
 
 
 

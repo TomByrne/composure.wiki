@@ -1,4 +1,4 @@
-*Classpath:* **org.tbyrne.composure.core.ComposeRoot**
+**org.tbyrne.composure.core.ComposeRoot**
 <p>
   ComposeRoot is the root item for the Composure library.
   When using Composure, one top-level ComposeRoot object should be

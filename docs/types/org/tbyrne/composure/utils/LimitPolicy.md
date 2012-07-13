@@ -1,11 +1,10 @@
-> Classpath: **org.tbyrne.composure.utils.LimitPolicy**
+**org.tbyrne.composure.utils.LimitPolicy**
 
 
 
-> Type: **enum**
+> *Type:* **enum**
 
-> Defined in: **org.tbyrne.composure.utils.TraitTypeLimiter**
-
+> *Defined in:* **org.tbyrne.composure.utils.TraitTypeLimiter**
 
 
 

@@ -1,4 +1,4 @@
-*Classpath:* **org.tbyrne.composure.utils.TraitChecker**
+**org.tbyrne.composure.utils.TraitChecker**
 
 
 

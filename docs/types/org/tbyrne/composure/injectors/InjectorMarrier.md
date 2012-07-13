@@ -1,4 +1,4 @@
-*Classpath:* **org.tbyrne.composure.injectors.InjectorMarrier**
+**org.tbyrne.composure.injectors.InjectorMarrier**
 
 
 

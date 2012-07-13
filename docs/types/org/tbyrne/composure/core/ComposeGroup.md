@@ -1,4 +1,4 @@
-*Classpath:* **org.tbyrne.composure.core.ComposeGroup**
+**org.tbyrne.composure.core.ComposeGroup**
 <p>
   ComposeGroup is the core item used in Composure. It represents one conceptual object.
   It shouldn't be directly overriden, instead it should be instantiated and then
