@@ -26,7 +26,7 @@
 
 > ```hx 
 	  The group to which this item is added. This is a method of convenience,
-	  and should return the item property cast as a ComposeGroup.
+	  and should return the 'item' property cast as a ComposeGroup.
 
 > ```
 
@@ -35,7 +35,7 @@
 
 > ```hx 
 	  The item which this trait is added to. Do not set this manually,
-	  the ComposeItem class sets this property automatically ehrn the
+	  the ComposeItem class sets this property automatically when the
 	  trait is added to it.
 
 > ```
@@ -60,7 +60,7 @@
 
 
 > ```hx 
-	  This provides a was for this trait to gain access to other traits in the
+	  This provides a way for this trait to gain access to other traits in the
 	  application.
 > ```
 
