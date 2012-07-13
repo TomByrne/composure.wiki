@@ -9,9 +9,8 @@
 
 
 
-> ```hx 
+> hx 
   ...
-> ```
 
 ##Static Methods:##
 

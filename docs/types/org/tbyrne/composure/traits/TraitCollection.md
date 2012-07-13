@@ -9,6 +9,11 @@
 
 
 
+> hx 
+  The TraitCollection holds a collection of traits and has the
+  ability to compare them to a collection of injectors. This is
+  used internally in Composure.
+
 
 
 ##Constructor:##

@@ -20,12 +20,12 @@
 
 
 
-> ```hx 
+> hx 
   The AbstractTrait class can be extended by any trait to gain access
   to the trait to which it is added. It also allows traits to access
   other traits in the application either via the injection metadata
   or via manually adding injectors via the addInjector method.
-  <br/>
+
   If, for whatever reason, it is not possible or convenient to extend
   AbstractTrait, it is also possible to instantiate it within your trait
   (passing 'this' in as the constructor argument) and returning this
@@ -33,7 +33,6 @@
   this situation you must also add the '@build(org.tbyrne.composure.macro.InjectorMacro.inject())'
   metadata to your class.
 
-> ```
 
 
 ##Constructor:##
@@ -59,21 +58,23 @@
 ##### **group** (default,null) : <a href="../../../../org/tbyrne/composure/core/ComposeGroup.html" class="type">org.tbyrne.composure.core.ComposeGroup</a>#####
 
 
-> ```hx 
+
+
+> hx 
 	  The group to which this item is added. This is a method of convenience,
 	  and returns the 'item' property cast as a ComposeGroup.
 
-> ```
 
 ##### **item** (default,set_item) : <a href="../../../../org/tbyrne/composure/core/ComposeItem.html" class="type">org.tbyrne.composure.core.ComposeItem</a>#####
 
 
-> ```hx 
+
+
+> hx 
 	  The item which this trait is added to. Do not set this manually,
 	  the ComposeItem class sets this property automatically when the
 	  trait is added to it.
 
-> ```
 
 ##Instance Methods:##
 
@@ -94,10 +95,11 @@
 
 
 
-> ```hx 
+
+
+> hx 
 	  Adds an injector to this trait, each injector is a description of a certain other trait
 	  that this trait would like access to.
-> ```
 
 
 #####**getInjectors** () : Array&lt;<a href="../../../../org/tbyrne/composure/injectors/IInjector.html" class="type">org.tbyrne.composure.injectors.IInjector</a>&gt;#####
@@ -116,10 +118,11 @@
 
 
 
-> ```hx 
+
+
+> hx 
 	  This provides a way for this trait to gain access to other traits in the
 	  application.
-> ```
 
 
 #####**removeInjector** (injector : <a href="../../../../org/tbyrne/composure/injectors/IInjector.html" class="type">org.tbyrne.composure.injectors.IInjector</a>) : Void#####
@@ -140,8 +143,9 @@
 
 
 
-> ```hx 
+
+
+> hx 
 	  Removes an injector from this trait.
-> ```
 
 

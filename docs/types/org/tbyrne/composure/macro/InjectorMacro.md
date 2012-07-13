@@ -9,7 +9,7 @@
 
 
 
-> ```hx 
+> hx 
   The InjectorMacro is used to convert inject metadata into IInjector objects.
   It gets run at compile-time using the build metadata:<br/>
   '@build(org.tbyrne.composure.macro.InjectorMacro.inject())'<br/>
@@ -19,7 +19,6 @@
   as all subclasses of AbstractTrait automatically get processed by the
   InjectorMacro.
 
-> ```
 
 
 
