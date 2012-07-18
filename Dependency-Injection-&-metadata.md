@@ -9,23 +9,26 @@ Using the `@inject` metadata tag, access to a trait of a certain type can be gai
 
 In this example, this ImageTrait class has it's sibling PositionTrait class injected in, so that it can apply the numerical position to the image itself:
 ```hx
-	class ImageTrait extends AbstractTrait, implements IUpdateOnFrameTrait
+	class CircleTrait extends AbstractTrait, implements IUpdateOnFrameTrait
 	{
 		@inject
 		public var position:PositionTrait;
 
-		private var image:Image;
-	
-		public function new(imageUrl:String) 
+		private var circle:Shape;
+
+		public function new(parent:MovieClip) 
 		{
 			super();
 			
-			image = new Image(imageUrl);
+			circle = new Shape();
+			circle.graphics.beginFill(0xff0000);
+			circle.graphics.drawCircle(0, 0, 20);
+			parent.addChild(circle);
 		}
 		
-		public function update():Void{
-			image.x = position.x;
-			image.y = position.y;
+		public function update():Void {
+			circle.x = position.x;
+			circle.y = position.y;
 		}
 	}
 ```
@@ -50,16 +53,17 @@ This example trait would be added to the stage or root item to update all IUpdat
 		private var timer:Timer;
 		private var interval_ms:Int;
 		private var updateTraits:Array<IUpdateOnFrameTrait>;
-	
+
 		public function new(interval_ms:Int) 
 		{
 			super();
 			
 			this.interval_ms = interval_ms;
 			updateTraits = [];
-						
+			
 			timer = new Timer(interval_ms);
-			timer.run = update;
+			timer.addEventListener(TimerEvent.TIMER, update);
+			timer.start();
 		}
 		
 		@injectAdd({desc:true,sibl:false})
@@ -69,17 +73,17 @@ This example trait would be added to the stage or root item to update all IUpdat
 		
 		@injectRemove
 		public function removeUpdateTrait(trait:IUpdateOnFrameTrait):Void{
-			updateTraits.splice(updateTraits.indexOf(trait),1);
+			updateTraits.remove(trait);
 		}
 		
-		private function update():Void{
+		private function update(e:TimerEvent):Void{
 			for(trait in updateTraits){
 				trait.update();
 			}
 		}
 		
 		// for use in next example
-		public function getFPS():Int{
+		public function getFPS():Int {
 			return Std.int(1000/interval_ms);
 		}
 	}
@@ -97,16 +101,17 @@ In this example, an FPSTrait is added to a ComposeGroup whic is a descendant of 
 		@inject({sibl:false,asc:true})
 		private var frameUpdater:FrameUpdater;
 		private var textDisplay:TextField;
-	
-		public function new() 
+
+		public function new(parent:MovieClip) 
 		{
 			super();
 
 			textDisplay = new TextField();
+			parent.addChild(textDisplay);
 		}
 		
 		public function update():Void{
-			textDisplay.text = "Intended Framerate: "+frameUpdater.getFPS();
+			textDisplay.text = "FPS: "+frameUpdater.getFPS();
 		}
 	}
 ```
@@ -120,16 +125,17 @@ If, for whatever reason, you wish to use these tags without extending AbstractTr
 		@inject({sibl:false,asc:true})
 		private var frameUpdater:FrameUpdater;
 		private var textDisplay:TextField;
-	
-		public function new() 
-		{
-			super();
 
+		public function new(parent:MovieClip) 
+		{
 			textDisplay = new TextField();
+			parent.addChild(textDisplay);
 		}
 		
 		public function update():Void{
-			textDisplay.text = "Intended Framerate: "+frameUpdater.getFPS();
+			textDisplay.text = "FPS: "+frameUpdater.getFPS();
 		}
 	}
 ```
+
+You can find this example within the repository (testSrc\org\tbyrne\compositionTest\DependencyInjectionMetadata.hx)
