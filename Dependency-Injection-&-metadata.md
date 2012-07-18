@@ -138,4 +138,4 @@ If, for whatever reason, you wish to use these tags without extending AbstractTr
 	}
 ```
 
-You can find this example within the repository (testSrc\org\tbyrne\compositionTest\DependencyInjectionMetadata.hx)
+You can find this example working within the repository (`testSrc\org\tbyrne\compositionTest\DependencyInjectionMetadata.hx`)
