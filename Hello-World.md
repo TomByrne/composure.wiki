@@ -31,6 +31,7 @@ In this example, a single ComposeGroup is added to the root. It has two simple T
 		private function set_msgProvider(value:MessageTrait):MessageTrait{
 			this.msgProvider = value;
 			trace(value.msg);
+			return value;
 		}
 	
 		public function new(){
