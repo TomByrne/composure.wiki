@@ -36,9 +36,9 @@ This means that the positioning logic is completely separate from the display lo
 
 Using the `@injectAdd` and `@injectRemove` tags, a trait can access **all** traits of a certain type (as opposed to just one).
 
-Typically, this will be used with the `desc='true'` option which changes the behaviour to search in descendant ComposeGroups for Traits.
+Typically, this will be used with the `desc:true` option which changes the behaviour to search in descendant ComposeGroups for Traits.
 
-By also specifying `sibl='false'`, we prevent the it from searching the traits of the ComposeGroup that this Trait is added to, unlike the other metadata options, this defaults to true.
+By also specifying `sibl:false`, we prevent the it from searching the traits of the ComposeGroup that this Trait is added to, unlike the other metadata options, this defaults to true.
 
 Notice these options only need to be specified once (on either the `@injectAdd` tag or the `@injectRemove` tag, but not both).
 These options can also be used on the `@inject` tag.
@@ -62,7 +62,7 @@ This example trait would be added to the stage or root item to update all IUpdat
 			timer.run = update;
 		}
 		
-		@injectAdd({desc='true',sibl='false'})
+		@injectAdd({desc:true,sibl:false})
 		public function addUpdateTrait(trait:IUpdateOnFrameTrait):Void{
 			updateTraits.push(trait);
 		}
@@ -94,7 +94,7 @@ In this example, an FPSTrait is added to a ComposeGroup whic is a descendant of 
 ```hx
 	class FPSTrait extends AbstractTrait, implements IUpdateOnFrameTrait
 	{
-		@inject({sibl='false',asc='true'})
+		@inject({sibl:false,asc:true})
 		private var frameUpdater:FrameUpdater;
 		private var textDisplay:TextField;
 	
@@ -117,7 +117,7 @@ If, for whatever reason, you wish to use these tags without extending AbstractTr
 	@:build(org.tbyrne.composure.macro.InjectorMacro.inject())
 	class FPSTrait implements IUpdateOnFrameTrait
 	{
-		@inject({sibl='false',asc='true'})
+		@inject({sibl:false,asc:true})
 		private var frameUpdater:FrameUpdater;
 		private var textDisplay:TextField;
 	
