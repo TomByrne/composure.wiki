@@ -1,10 +1,10 @@
-**org.tbyrne.composure.utils.LimitPolicy**
+**composure.utils.LimitPolicy**
 
 
 
 > *Type:* **enum**
 
-> *Defined in:* **org.tbyrne.composure.utils.TraitTypeLimiter**
+> *Defined in:* **composure.utils.TraitTypeLimiter**
 
 
 

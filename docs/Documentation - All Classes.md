@@ -1,40 +1,40 @@
 
-* [org.tbyrne.composure.core.ComposeGroup](ComposeGroup)
+* [composure.core.ComposeGroup](ComposeGroup)
 
-* [org.tbyrne.composure.core.ComposeItem](ComposeItem)
+* [composure.core.ComposeItem](ComposeItem)
 
-* [org.tbyrne.composure.core.ComposeRoot](ComposeRoot)
+* [composure.core.ComposeRoot](ComposeRoot)
 
-* [org.tbyrne.composure.injectors.AbstractInjector](AbstractInjector)
+* [composure.injectors.AbstractInjector](AbstractInjector)
 
-* [org.tbyrne.composure.injectors.IInjector](IInjector)
+* [composure.injectors.IInjector](IInjector)
 
-* [org.tbyrne.composure.injectors.Injector](Injector)
+* [composure.injectors.Injector](Injector)
 
-* [org.tbyrne.composure.injectors.InjectorMarrier](InjectorMarrier)
+* [composure.injectors.InjectorMarrier](InjectorMarrier)
 
-* [org.tbyrne.composure.injectors.PropInjector](PropInjector)
+* [composure.injectors.PropInjector](PropInjector)
 
-* [org.tbyrne.composure.macro.InjectorMacro](InjectorMacro)
+* [composure.macro.InjectorMacro](InjectorMacro)
 
-* [org.tbyrne.composure.traits.AbstractTrait](AbstractTrait)
+* [composure.traits.AbstractTrait](AbstractTrait)
 
-* [org.tbyrne.composure.traits.ITrait](ITrait)
+* [composure.traits.ITrait](ITrait)
 
-* [org.tbyrne.composure.traits.TraitCollection](TraitCollection)
+* [composure.traits.TraitCollection](TraitCollection)
 
-* [org.tbyrne.composure.utils.AddType](AddType)
+* [composure.utils.AddType](AddType)
 
-* [org.tbyrne.composure.utils.GenerationChecker](GenerationChecker)
+* [composure.utils.GenerationChecker](GenerationChecker)
 
-* [org.tbyrne.composure.utils.ITransmittableTrait](ITransmittableTrait)
+* [composure.utils.ITransmittableTrait](ITransmittableTrait)
 
-* [org.tbyrne.composure.utils.ItemType](ItemType)
+* [composure.utils.ItemType](ItemType)
 
-* [org.tbyrne.composure.utils.LimitPolicy](LimitPolicy)
+* [composure.utils.LimitPolicy](LimitPolicy)
 
-* [org.tbyrne.composure.utils.TraitChecker](TraitChecker)
+* [composure.utils.TraitChecker](TraitChecker)
 
-* [org.tbyrne.composure.utils.TraitFurnisher](TraitFurnisher)
+* [composure.utils.TraitFurnisher](TraitFurnisher)
 
-* [org.tbyrne.composure.utils.TraitTypeLimiter](TraitTypeLimiter)
+* [composure.utils.TraitTypeLimiter](TraitTypeLimiter)

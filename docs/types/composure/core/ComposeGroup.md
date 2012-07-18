@@ -1,4 +1,4 @@
-**org.tbyrne.composure.core.ComposeGroup**
+**composure.core.ComposeGroup**
 <p>
   ComposeGroup is the core item used in Composure. It represents one conceptual object.
   It shouldn't be directly overriden, instead it should be instantiated and then
@@ -12,9 +12,9 @@
 
 > *Type:* **class**
 
-> *Extends:* **[org.tbyrne.composure.core.ComposeItem](ComposeItem)**
+> *Extends:* **[composure.core.ComposeItem](ComposeItem)**
 
-> *Subclasses:* **org.tbyrne.composure.core.ComposeRoot**
+> *Subclasses:* **composure.core.ComposeRoot**
 
 
 
@@ -36,32 +36,32 @@
 
 ##Instance Variables:##
 
-##### **children** (get_children,null) : Array&lt;<a href="../../../../org/tbyrne/composure/core/ComposeItem.html" class="type">ComposeItem</a>&gt;#####
+##### **children** (get_children,null) : Array&lt;<a href="../../composure/core/ComposeItem.html" class="type">ComposeItem</a>&gt;#####
 
 
 
-##### **parentItem** (getParentItem,setParentItem) : <a href="../../../../org/tbyrne/composure/core/ComposeGroup.html" class="type">ComposeGroup</a>#####
+##### **parentItem** (getParentItem,setParentItem) : <a href="../../composure/core/ComposeGroup.html" class="type">ComposeGroup</a>#####
 <p>
 	  The ComposeGroup to which this item is added, if this is the root 'parentItem' will be a self-reference.
 	  This value is set automatically and shouldn't be manually changed.
 
 </p>
 
-> *Inherited from:* org.tbyrne.composure.core.ComposeItem
+> *Inherited from:* composure.core.ComposeItem
 
-##### **root** (getRoot,null) : <a href="../../../../org/tbyrne/composure/core/ComposeRoot.html" class="type">ComposeRoot</a>#####
+##### **root** (getRoot,null) : <a href="../../composure/core/ComposeRoot.html" class="type">ComposeRoot</a>#####
 <p>
 	  The ComposeRoot which is the top-level parent, if this is the root 'root' will be a self-reference.
 	  This value is set automatically and shouldn't be manually changed.
 
 </p>
 
-> *Inherited from:* org.tbyrne.composure.core.ComposeItem
+> *Inherited from:* composure.core.ComposeItem
 
 ##Instance Methods:##
 
 
-#####**addAscendingInjector** (injector : <a href="../../../../org/tbyrne/composure/injectors/IInjector.html" class="type">org.tbyrne.composure.injectors.IInjector</a>) : Void#####
+#####**addAscendingInjector** (injector : <a href="../../composure/injectors/IInjector.html" class="type">composure.injectors.IInjector</a>) : Void#####
 <p>
 	  This is an interal function of Composure. Do not call this method.
 
@@ -93,7 +93,7 @@
 
 
 
-#####**addItem** (item : <a href="../../../../org/tbyrne/composure/core/ComposeItem.html" class="type">ComposeItem</a>) : Void#####
+#####**addItem** (item : <a href="../../composure/core/ComposeItem.html" class="type">ComposeItem</a>) : Void#####
 <p>
 	  Adds a child ComposeItem to this ComposeGroup.
 </p>
@@ -112,7 +112,7 @@
 
 #####**addTrait** (trait : Dynamic) : Void#####
 
-> *Overrides:* **org.tbyrne.composure.core.ComposeItem**
+> *Overrides:* **composure.core.ComposeItem**
 
 
 
@@ -125,7 +125,7 @@
 
 #####**addTraits** (traits : Array&lt;Dynamic&gt;) : Void#####
 
-> *Overrides:* **org.tbyrne.composure.core.ComposeItem**
+> *Overrides:* **composure.core.ComposeItem**
 
 
 
@@ -136,7 +136,7 @@
 
 
 
-#####**callForDescTraits** &lt;TraitType&gt;(func : <a href="../../../../org/tbyrne/composure/core/ComposeItem.html" class="type">ComposeItem</a> -> Dynamic -> Void, ?TraitType : Class&lt;callForDescTraits.TraitType&gt;) : Void#####
+#####**callForDescTraits** &lt;TraitType&gt;(func : <a href="../../composure/core/ComposeItem.html" class="type">ComposeItem</a> -> Dynamic -> Void, ?TraitType : Class&lt;callForDescTraits.TraitType&gt;) : Void#####
 <p>
 	  Calls a function once for each descendant trait that matches a certain type. This ComposeGroup and
 	  the matched trait are passed through as arguments. A function should have a signature like:<br/>
@@ -159,7 +159,7 @@
 
 
 
-#####**callForTraits** &lt;TraitType&gt;(func : <a href="../../../../org/tbyrne/composure/core/ComposeItem.html" class="type">ComposeItem</a> -> callForTraits.TraitType -> Void, ?TraitType : Class&lt;callForTraits.TraitType&gt;) : Void#####
+#####**callForTraits** &lt;TraitType&gt;(func : <a href="../../composure/core/ComposeItem.html" class="type">ComposeItem</a> -> callForTraits.TraitType -> Void, ?TraitType : Class&lt;callForTraits.TraitType&gt;) : Void#####
 <p>
 	  Calls a function once for each trait that matches a certain type. The ComposeItem and
 	  trait are passed through as arguments. A function should have a signature like:<br/>
@@ -168,7 +168,7 @@
 	  </code>
 </p>
 
-> *Inherited from:* **org.tbyrne.composure.core.ComposeItem**
+> *Inherited from:* **composure.core.ComposeItem**
 
 > *Parameters:*
 > * `func` The function to call.> * `TraitType` The type which the returned traits must implement. If no type is passed in, the function is called for all traits. 
@@ -223,7 +223,7 @@
 	  Gets the first trait of a certain type.
 </p>
 
-> *Inherited from:* **org.tbyrne.composure.core.ComposeItem**
+> *Inherited from:* **composure.core.ComposeItem**
 
 > *Parameters:*  `TraitType` The type which the returned trait must implement.
 
@@ -242,7 +242,7 @@
 	  Gets a list of traits of a certain type.
 </p>
 
-> *Inherited from:* **org.tbyrne.composure.core.ComposeItem**
+> *Inherited from:* **composure.core.ComposeItem**
 
 > *Parameters:*  `TraitType` The type which the returned traits must implement. If no type is passed in, all traits are returned.
 
@@ -274,7 +274,7 @@
 
 #####**removeAllTraits** () : Void#####
 
-> *Overrides:* **org.tbyrne.composure.core.ComposeItem**
+> *Overrides:* **composure.core.ComposeItem**
 
 
 
@@ -285,7 +285,7 @@
 
 
 
-#####**removeAscendingInjector** (injector : <a href="../../../../org/tbyrne/composure/injectors/IInjector.html" class="type">org.tbyrne.composure.injectors.IInjector</a>) : Void#####
+#####**removeAscendingInjector** (injector : <a href="../../composure/injectors/IInjector.html" class="type">composure.injectors.IInjector</a>) : Void#####
 <p>
 	  This is an interal function of Composure. Do not call this method.
 
@@ -317,7 +317,7 @@
 
 
 
-#####**removeItem** (item : <a href="../../../../org/tbyrne/composure/core/ComposeItem.html" class="type">ComposeItem</a>) : Void#####
+#####**removeItem** (item : <a href="../../composure/core/ComposeItem.html" class="type">ComposeItem</a>) : Void#####
 <p>
 	  Removes a child ComposeItem from this ComposeGroup.
 </p>
@@ -336,7 +336,7 @@
 
 #####**removeTrait** (trait : Dynamic) : Void#####
 
-> *Overrides:* **org.tbyrne.composure.core.ComposeItem**
+> *Overrides:* **composure.core.ComposeItem**
 
 
 
@@ -349,7 +349,7 @@
 
 #####**removeTraits** (traits : Array&lt;Dynamic&gt;) : Void#####
 
-> *Overrides:* **org.tbyrne.composure.core.ComposeItem**
+> *Overrides:* **composure.core.ComposeItem**
 
 
 

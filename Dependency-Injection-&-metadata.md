@@ -119,7 +119,7 @@ In this example, an FPSTrait is added to a ComposeGroup whic is a descendant of 
 In all of these examples, AbstractTrait is extended. This forces the macro system to check you class for `@inject/injectAdd/injectRemove` tags.
 If, for whatever reason, you wish to use these tags without extending AbstractTrait, it is possible to manually list your class with the macro like this:
 ```hx
-	@:build(org.tbyrne.composure.macro.InjectorMacro.inject())
+	@:build(composure.macro.InjectorMacro.inject())
 	class FPSTrait implements IUpdateOnFrameTrait
 	{
 		@inject({sibl:false,asc:true})
@@ -138,4 +138,4 @@ If, for whatever reason, you wish to use these tags without extending AbstractTr
 	}
 ```
 
-You can find this example working within the repository (`testSrc\org\tbyrne\compositionTest\DependencyInjectionMetadata.hx`)
+You can find this example working within the repository (`testSrc\compositionTest\DependencyInjectionMetadata.hx`)

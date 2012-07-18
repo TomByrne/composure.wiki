@@ -1,4 +1,4 @@
-**org.tbyrne.composure.utils.GenerationChecker**
+**composure.utils.GenerationChecker**
 
 
 
@@ -8,7 +8,7 @@
 ##Static Methods:##
 
 
-#####**createTraitCheck** (?maxGenerations : Int, ?descending : Bool, ?relatedItem : <a href="../../../../org/tbyrne/composure/utils/ItemType.html" class="type">ItemType</a>) : <a href="../../../../org/tbyrne/composure/core/ComposeItem.html" class="type">org.tbyrne.composure.core.ComposeItem</a> -> <a href="../../../../org/tbyrne/composure/injectors/Injector.html" class="type">org.tbyrne.composure.injectors.Injector</a> -> Bool#####
+#####**createTraitCheck** (?maxGenerations : Int, ?descending : Bool, ?relatedItem : <a href="../../composure/utils/ItemType.html" class="type">ItemType</a>) : <a href="../../composure/core/ComposeItem.html" class="type">composure.core.ComposeItem</a> -> <a href="../../composure/injectors/Injector.html" class="type">composure.injectors.Injector</a> -> Bool#####
 <p>
 	  The createTraitCheck method can be used to limit the scope of a certain Injector
 	  to a certain amount of generations. It generates a function which can be assigned

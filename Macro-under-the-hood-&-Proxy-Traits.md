@@ -31,7 +31,7 @@ So when your trait does not extend AbstractTrait (and the method addInjector is 
 
 When the macro comes this (equivilant) class:
 ```hx
-	@:build(org.tbyrne.composure.macro.InjectorMacro.inject())
+	@:build(composure.macro.InjectorMacro.inject())
 	class PositionDisplay{
 
 		@inject

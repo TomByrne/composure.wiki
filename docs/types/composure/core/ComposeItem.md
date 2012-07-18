@@ -1,4 +1,4 @@
-**org.tbyrne.composure.core.ComposeItem**
+**composure.core.ComposeItem**
 <p>
   ComposeItem forms is the base class of all conceptual items in Composure.
   It allows traits to be added and removed.<br/>
@@ -11,7 +11,7 @@
 
 > *Type:* **class**
 
-> *Subclasses:* **org.tbyrne.composure.core.ComposeGroup**
+> *Subclasses:* **composure.core.ComposeGroup**
 
 
 
@@ -33,7 +33,7 @@
 
 ##Instance Variables:##
 
-##### **parentItem** (getParentItem,setParentItem) : <a href="../../../../org/tbyrne/composure/core/ComposeGroup.html" class="type">ComposeGroup</a>#####
+##### **parentItem** (getParentItem,setParentItem) : <a href="../../composure/core/ComposeGroup.html" class="type">ComposeGroup</a>#####
 <p>
 	  The ComposeGroup to which this item is added, if this is the root 'parentItem' will be a self-reference.
 	  This value is set automatically and shouldn't be manually changed.
@@ -42,7 +42,7 @@
 
 
 
-##### **root** (getRoot,null) : <a href="../../../../org/tbyrne/composure/core/ComposeRoot.html" class="type">ComposeRoot</a>#####
+##### **root** (getRoot,null) : <a href="../../composure/core/ComposeRoot.html" class="type">ComposeRoot</a>#####
 <p>
 	  The ComposeRoot which is the top-level parent, if this is the root 'root' will be a self-reference.
 	  This value is set automatically and shouldn't be manually changed.
@@ -93,7 +93,7 @@
 
 
 
-#####**callForTraits** &lt;TraitType&gt;(func : <a href="../../../../org/tbyrne/composure/core/ComposeItem.html" class="type">ComposeItem</a> -> callForTraits.TraitType -> Void, ?TraitType : Class&lt;callForTraits.TraitType&gt;) : Void#####
+#####**callForTraits** &lt;TraitType&gt;(func : <a href="../../composure/core/ComposeItem.html" class="type">ComposeItem</a> -> callForTraits.TraitType -> Void, ?TraitType : Class&lt;callForTraits.TraitType&gt;) : Void#####
 <p>
 	  Calls a function once for each trait that matches a certain type. The ComposeItem and
 	  trait are passed through as arguments. A function should have a signature like:<br/>
