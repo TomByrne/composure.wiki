@@ -1,10 +1,10 @@
-**composure.utils.AddType**
+**composure.utilTraits.AddType**
 
 
 
 > *Type:* **enum**
 
-> *Defined in:* **composure.utils.TraitFurnisher**
+> *Defined in:* **composure.utilTraits.TraitFurnisher**
 
 
 

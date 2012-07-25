@@ -73,7 +73,7 @@
 
 
 
-#####**isInterestedIn** (trait : Dynamic) : Bool#####
+#####**isInterestedIn** (item : <a href="../../composure/core/ComposeItem.html" class="type">composure.core.ComposeItem</a>, trait : Dynamic) : Bool#####
 
 
 

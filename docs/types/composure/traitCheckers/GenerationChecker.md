@@ -1,4 +1,4 @@
-**composure.utils.GenerationChecker**
+**composure.traitCheckers.GenerationChecker**
 
 
 
@@ -8,9 +8,9 @@
 ##Static Methods:##
 
 
-#####**createTraitCheck** (?maxGenerations : Int, ?descending : Bool, ?relatedItem : <a href="../../composure/utils/ItemType.html" class="type">ItemType</a>) : <a href="../../composure/core/ComposeItem.html" class="type">composure.core.ComposeItem</a> -> <a href="../../composure/injectors/Injector.html" class="type">composure.injectors.Injector</a> -> Bool#####
+#####**create** (?maxGenerations : Int, ?descending : Bool, ?relatedItem : <a href="../../composure/traitCheckers/ItemType.html" class="type">ItemType</a>) : <a href="../../composure/core/ComposeItem.html" class="type">composure.core.ComposeItem</a> -> Dynamic -> <a href="../../composure/injectors/Injector.html" class="type">composure.injectors.Injector</a> -> Bool#####
 <p>
-	  The createTraitCheck method can be used to limit the scope of a certain Injector
+	  The create method can be used to limit the scope of a certain Injector
 	  to a certain amount of generations. It generates a function which can be assigned
 	  to either the stopDescendingAt or stopAscendingAt properties of the Injector class.<br/>
 	  <br/>
@@ -18,7 +18,7 @@
 	  grandchild items) you could do something like this:
 	  <pre><code>
 	  var injector:Injector = new Injector(IPositionTrait, childPosAdded, childPosRemoved, false, true, false);
-	  injector.stopDescendingAt = GenerationChecker.createTraitCheck(1,true,ItemType.injectorItem);
+	  injector.stopDescendingAt = GenerationChecker.create(1,true,ItemType.injectorItem);
 	  addInjector(injector);
 	  </code></pre>
 

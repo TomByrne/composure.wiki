@@ -1,10 +1,10 @@
-**composure.utils.LimitPolicy**
+**composure.utilTraits.LimitPolicy**
 
 
 
 > *Type:* **enum**
 
-> *Defined in:* **composure.utils.TraitTypeLimiter**
+> *Defined in:* **composure.utilTraits.TraitTypeLimiter**
 
 
 

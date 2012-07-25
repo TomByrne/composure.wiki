@@ -29,10 +29,6 @@
 
 > *Inherited from:* composure.injectors.AbstractInjector
 
-##### **additionalTraits**  : Array&lt;Class&lt;Dynamic&gt;&gt;#####
-
-> *Inherited from:* composure.injectors.Injector
-
 ##### **ascendants**  : Bool#####
 
 > *Inherited from:* composure.injectors.AbstractInjector
@@ -45,7 +41,7 @@
 
 > *Inherited from:* composure.injectors.AbstractInjector
 
-##### **matchProps**  : Hash&lt;Dynamic&gt;#####
+##### **matchTrait**  : <a href="../../composure/core/ComposeItem.html" class="type">composure.core.ComposeItem</a> -> Dynamic -> <a href="../../composure/injectors/Injector.html" class="type">Injector</a> -> Bool#####
 
 > *Inherited from:* composure.injectors.Injector
 
@@ -73,15 +69,11 @@
 
 > *Inherited from:* composure.injectors.AbstractInjector
 
-##### **stopAscendingAt**  : <a href="../../composure/core/ComposeItem.html" class="type">composure.core.ComposeItem</a> -> <a href="../../composure/injectors/Injector.html" class="type">Injector</a> -> Bool#####
+##### **stopAscendingAt**  : <a href="../../composure/core/ComposeItem.html" class="type">composure.core.ComposeItem</a> -> Dynamic -> <a href="../../composure/injectors/Injector.html" class="type">Injector</a> -> Bool#####
 
 > *Inherited from:* composure.injectors.Injector
 
-##### **stopDescendingAt**  : <a href="../../composure/core/ComposeItem.html" class="type">composure.core.ComposeItem</a> -> <a href="../../composure/injectors/Injector.html" class="type">Injector</a> -> Bool#####
-
-> *Inherited from:* composure.injectors.Injector
-
-##### **unlessHasTraits**  : Array&lt;Class&lt;Dynamic&gt;&gt;#####
+##### **stopDescendingAt**  : <a href="../../composure/core/ComposeItem.html" class="type">composure.core.ComposeItem</a> -> Dynamic -> <a href="../../composure/injectors/Injector.html" class="type">Injector</a> -> Bool#####
 
 > *Inherited from:* composure.injectors.Injector
 
@@ -98,7 +90,7 @@
 > *Inherited from:* **composure.injectors.AbstractInjector**
 
 
-#####**isInterestedIn** (trait : Dynamic) : Bool#####
+#####**isInterestedIn** (item : <a href="../../composure/core/ComposeItem.html" class="type">composure.core.ComposeItem</a>, trait : Dynamic) : Bool#####
 
 > *Inherited from:* **composure.injectors.Injector**
 

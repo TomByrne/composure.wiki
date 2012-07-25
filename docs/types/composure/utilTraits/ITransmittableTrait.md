@@ -1,10 +1,10 @@
-**composure.utils.ITransmittableTrait**
+**composure.utilTraits.ITransmittableTrait**
 
 
 
 > *Type:* **interface**
 
-> *Defined in:* **composure.utils.TraitTypeLimiter**
+> *Defined in:* **composure.utilTraits.TraitTypeLimiter**
 
 
 

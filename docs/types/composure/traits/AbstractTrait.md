@@ -23,7 +23,7 @@
 
 
 > *Subclasses:*
-> * **composure.utils.TraitFurnisher**> * **composure.utils.TraitTypeLimiter**
+> * **composure.utilTraits.TraitFurnisher**> * **composure.utilTraits.TraitTypeLimiter**
 
 
 

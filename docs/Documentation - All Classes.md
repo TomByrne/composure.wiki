@@ -17,24 +17,26 @@
 
 * [composure.macro.InjectorMacro](InjectorMacro)
 
+* [composure.traitCheckers.GenerationChecker](GenerationChecker)
+
+* [composure.traitCheckers.ItemType](ItemType)
+
+* [composure.traitCheckers.MatchProps](MatchProps)
+
+* [composure.traitCheckers.TraitTypeChecker](TraitTypeChecker)
+
 * [composure.traits.AbstractTrait](AbstractTrait)
 
 * [composure.traits.ITrait](ITrait)
 
 * [composure.traits.TraitCollection](TraitCollection)
 
-* [composure.utils.AddType](AddType)
+* [composure.utilTraits.AddType](AddType)
 
-* [composure.utils.GenerationChecker](GenerationChecker)
+* [composure.utilTraits.ITransmittableTrait](ITransmittableTrait)
 
-* [composure.utils.ITransmittableTrait](ITransmittableTrait)
+* [composure.utilTraits.LimitPolicy](LimitPolicy)
 
-* [composure.utils.ItemType](ItemType)
+* [composure.utilTraits.TraitFurnisher](TraitFurnisher)
 
-* [composure.utils.LimitPolicy](LimitPolicy)
-
-* [composure.utils.TraitChecker](TraitChecker)
-
-* [composure.utils.TraitFurnisher](TraitFurnisher)
-
-* [composure.utils.TraitTypeLimiter](TraitTypeLimiter)
+* [composure.utilTraits.TraitTypeLimiter](TraitTypeLimiter)

@@ -1,10 +1,10 @@
-**composure.utils.ItemType**
+**composure.traitCheckers.ItemType**
 
 
 
 > *Type:* **enum**
 
-> *Defined in:* **composure.utils.GenerationChecker**
+> *Defined in:* **composure.traitCheckers.GenerationChecker**
 
 
 

@@ -1,21 +1,14 @@
-**composure.utils.TraitFurnisher**
+**composure.utilTraits.TraitTypeLimiter**
 <p>
-  The TraitFurnisher class is used to add traits to an item in response
-  to a certain type of trait being added to the item.<br/>
-  <br/>
-  This is very useful when creating interchangable libraries. For example,
-  when wanting to add a platform specific display trait to a items in the
-  presence of another trait:
-  <pre><code>
-  var traitFurnisher:TraitFurnisher = new TraitFurnisher(AddType.traitItem, RectangleInfo, <code>HtmlRectangleDisplay</code>);
-  stage.addTrait(traitFurnisher);
-  </code></pre>
-  In this example, any item which has a RectangleInfo trait added to it (representing
-  a rectangle's position and size) will also get a HtmlRectangleDisplay trait added to
-  it. The HtmlRectangleDisplay object can then access the RectangleInfo's size and
-  position properties using injection metadata. In this way, the display method for
-  all rectangles could be quickly and easily be swapped out for another display trait.
-
+  TraitTypeLimiter is used to restrict the amount of a certain type of trait
+  which can be added to a certain item. It could be used, for example, to limit the
+  amount of IMatrixTransform traits on a certain item to 1.<br/>
+  If the initially added trait (i.e. the last one added before maxCount was reached)
+  implements ITransmittableTrait, then the removed trait will be passed into this
+  trait using the transmitFrom method, this allows the existing trait to copy over
+  information from the new trait.<br/>
+  Typically this class is used when the end user has control over trait structures
+  to enforce certain rules.
 </p>
 
 
@@ -30,19 +23,11 @@
 
 
 ##Constructor:##
-#####**new**(addType : <a href="../../composure/utils/AddType.html" class="type">AddType</a>, ?concernedTraitType : Class&lt;Dynamic&gt;, ?traitTypes : Array&lt;Dynamic&gt;, ?traitFactories : Array&lt;Void -> Dynamic&gt;, ?searchSiblings : Bool, ?searchDescendants : Bool, ?searchAscendants : Bool, ?adoptTrait : Bool)#####
+#####**new**(?traitType : Class&lt;Dynamic&gt;, ?policy : <a href="../../composure/utilTraits/LimitPolicy.html" class="type">LimitPolicy</a>, ?maxCount : Int, ?siblings : Bool, ?descendants : Bool, ?ascendants : Bool)#####
 
 
 
 ##Instance Variables:##
-
-##### **adoptTrait** (default,set_adoptTrait) : Bool#####
-
-
-
-##### **concernedTraitType** (default,set_concernedTraitType) : Class&lt;Dynamic&gt;#####
-
-
 
 ##### **group** (default,null) : <a href="../../composure/core/ComposeGroup.html" class="type">composure.core.ComposeGroup</a>#####
 <p>
@@ -63,15 +48,11 @@
 
 > *Inherited from:* composure.traits.AbstractTrait
 
-##### **searchAscendants** (default,set_searchAscendants) : Bool#####
+##### **maxCount** (default,set_maxCount) : Int#####
 
 
 
-##### **searchDescendants** (default,set_searchDescendants) : Bool#####
-
-
-
-##### **searchSiblings** (default,set_searchSiblings) : Bool#####
+##### **policy**  : <a href="../../composure/utilTraits/LimitPolicy.html" class="type">LimitPolicy</a>#####
 
 
 
@@ -92,21 +73,6 @@
 
 
 
-
-
-
-
-#####**addTrait** (trait : Dynamic) : Void#####
-
-
-
-
-#####**addTraitFactory** (traitFactory : Void -> Dynamic) : Void#####
-
-
-
-
-#####**addTraitType** (traitType : Class&lt;Dynamic&gt;) : Void#####
 
 
 
@@ -144,6 +110,11 @@
 
 > *See:*  `addInjector`
 
+
+
+
+
+#####**setConcern** (traitType : Class&lt;Dynamic&gt;, ?siblings : Bool, ?descendants : Bool, ?ascendants : Bool) : Void#####
 
 
 
