@@ -13,7 +13,7 @@
 
 ##Instance Variables:##
 
-##### **traitInjectors** (getTraitInjectors,null) : org.tbyrne.collections.IndexedList&lt;<a href="../../composure/injectors/IInjector.html" class="type">IInjector</a>&gt;#####
+##### **traitInjectors** (getTraitInjectors,null) : org.tbyrne.collections.UniqueList&lt;<a href="../../composure/injectors/IInjector.html" class="type">IInjector</a>&gt;#####
 
 
 

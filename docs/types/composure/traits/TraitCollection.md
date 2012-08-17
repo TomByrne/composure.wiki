@@ -27,7 +27,7 @@
 
 
 
-##### **traits** (default,null) : org.tbyrne.collections.IndexedList&lt;Dynamic&gt;#####
+##### **traits** (default,null) : org.tbyrne.collections.UniqueList&lt;Dynamic&gt;#####
 
 
 

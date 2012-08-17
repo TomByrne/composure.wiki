@@ -67,23 +67,7 @@
 
 
 
-#####**addChildTrait** (trait : Dynamic) : Void#####
-<p>
-	  This is an interal function of Composure. Do not call this method.
-
-</p>
-
-> *Inherited from:* **composure.core.ComposeGroup**
-
-
-
-
-
-
-
-
-
-#####**addItem** (item : <a href="../../composure/core/ComposeItem.html" class="type">ComposeItem</a>) : Void#####
+#####**addChild** (item : <a href="../../composure/core/ComposeItem.html" class="type">ComposeItem</a>) : Void#####
 <p>
 	  Adds a child ComposeItem to this ComposeGroup.
 </p>
@@ -91,6 +75,22 @@
 > *Inherited from:* **composure.core.ComposeGroup**
 
 > *Parameters:*  `item` A ComposeItem object to add as a child to this group.
+
+
+
+
+
+
+
+
+
+#####**addChildTrait** (trait : Dynamic) : Void#####
+<p>
+	  This is an interal function of Composure. Do not call this method.
+
+</p>
+
+> *Inherited from:* **composure.core.ComposeGroup**
 
 
 
@@ -288,23 +288,7 @@
 
 
 
-#####**removeChildTrait** (trait : Dynamic) : Void#####
-<p>
-	  This is an interal function of Composure. Do not call this method.
-
-</p>
-
-> *Inherited from:* **composure.core.ComposeGroup**
-
-
-
-
-
-
-
-
-
-#####**removeItem** (item : <a href="../../composure/core/ComposeItem.html" class="type">ComposeItem</a>) : Void#####
+#####**removeChild** (item : <a href="../../composure/core/ComposeItem.html" class="type">ComposeItem</a>) : Void#####
 <p>
 	  Removes a child ComposeItem from this ComposeGroup.
 </p>
@@ -312,6 +296,22 @@
 > *Inherited from:* **composure.core.ComposeGroup**
 
 > *Parameters:*  `item` A ComposeItem object to remove as a child from this group.
+
+
+
+
+
+
+
+
+
+#####**removeChildTrait** (trait : Dynamic) : Void#####
+<p>
+	  This is an interal function of Composure. Do not call this method.
+
+</p>
+
+> *Inherited from:* **composure.core.ComposeGroup**
 
 
 

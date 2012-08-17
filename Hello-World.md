@@ -10,7 +10,7 @@ In this example, a single ComposeGroup is added to the root. It has two simple T
 	        item.addTrait(new MessageTrait("Hello World"));
 	        item.addTrait(new LogTrait());
 	
-	        root.addItem(item);
+	        root.addChild(item);
 	    }
     }
 

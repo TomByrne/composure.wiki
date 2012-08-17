@@ -89,12 +89,12 @@ Now you could use easelJS from within haxe (and with a completely abstracted dis
 			var root = new ComposeRoot();
 
 			var stage:ComposeGroup = new ComposeGroup([new StageTrait("canvas-element")]);
-			root.addItem(stage);
+			root.addChild(stage);
 			
-			stage.addItem(createRect(0 ,0 ,40,40));
-			stage.addItem(createRect(0 ,80,40,40));
-			stage.addItem(createRect(80,80,40,40));
-			stage.addItem(createRect(80,0 ,40,40));
+			stage.addChild(createRect(0 ,0 ,40,40));
+			stage.addChild(createRect(0 ,80,40,40));
+			stage.addChild(createRect(80,80,40,40));
+			stage.addChild(createRect(80,0 ,40,40));
 		}
 		private function createRect(x:Int, y:Int, w:Int, h:Int):ComposeGroup{
 			var display:Shape = new Shape();
