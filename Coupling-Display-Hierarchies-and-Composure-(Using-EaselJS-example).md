@@ -5,7 +5,7 @@ In this example, I'll show how this coupling can be achieved with EaselJS (via [
 
 Firstly we must define a trait to wrap the core display objects of the Display system (in the case of EaselJS this is a `createjs.easel.DisplayObject`):
 ```hx
-	class DisplayObjectTrait extends AbstractSkin
+	class DisplayObjectTrait extends AbsPosSizeAwareTrait
 	{
 		public var displayObject(default, null):DisplayObject;
 	
