@@ -92,7 +92,7 @@ This example trait would be added to the stage or root item to update all IUpdat
 
 **Accessing an ascendant trait**
 
-There is a third option on the metadata tags which will cause them to search their ascendants for a certain trait type. This can be used with `@inject` to get a single trait, or with `@injectAdd/injectRemove` to get all matching traits.
+There is another option on the metadata tags which will cause them to search their ascendants for a certain trait type. This can be used with `@inject` to get a single trait, or with `@injectAdd/injectRemove` to get all matching traits.
 
 In this example, an FPSTrait is added to a ComposeGroup whic is a descendant of the stage/root to display the intended frames per second by accessing the FrameUpdater trait from the stage/root:
 ```hx
@@ -115,6 +115,16 @@ In this example, an FPSTrait is added to a ComposeGroup whic is a descendant of 
 		}
 	}
 ```
+
+**Accessing an trait universally**
+
+The final way type of access that can be used is *universal*, this will search for trait/s across the whole composure hierarchy. I would recommend against relying on this method, as it limits the reusability of certain parts of an application. It is very useful for (for example) debugging displays, which can use universal searching for a particular trait to avoid having to explicitly know where it is in your application.
+Universal access does not exclude access via the other types, so a specific trait could be received multiple times if it doesn't disable the other access types.
+Similarly to the other access types, there is an abbreviation "uni" which can be used in metadata:
+```hx
+	@inject({sibl:false, uni:true})
+```
+
 **Using injector tags without inheriting from AbstractTrait**
 In all of these examples, AbstractTrait is extended. This forces the macro system to check you class for `@inject/injectAdd/injectRemove` tags.
 If, for whatever reason, you wish to use these tags without extending AbstractTrait, it is possible to manually list your class with the macro like this:
