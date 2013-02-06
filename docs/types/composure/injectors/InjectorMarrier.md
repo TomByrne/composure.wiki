@@ -7,7 +7,7 @@
 
 
 ##Constructor:##
-#####**new**(item : <a href="../../composure/core/ComposeItem.html" class="type">composure.core.ComposeItem</a>, traits : <a href="../../composure/traits/TraitCollection.html" class="type">composure.traits.TraitCollection</a>)#####
+#####**new**(traits : <a href="../../composure/traits/TraitCollection.html" class="type">composure.traits.TraitCollection</a>)#####
 
 
 

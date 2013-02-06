@@ -1,6 +1,5 @@
 **composure.traits.TraitCollection**
-<p>
-  The TraitCollection holds a collection of traits and has the
+<p> The TraitCollection holds a collection of traits and has the
   ability to compare them to a collection of injectors. This is
   used internally in Composure.
 
@@ -19,22 +18,26 @@
 
 ##Instance Variables:##
 
-##### **traitAdded** (getTraitAdded,null) : hsl.haxe.Signaler&lt;Dynamic&gt;#####
+##### **testSignal** (get_testSignal,null) : msignal.Signal1&lt;Dynamic&gt;#####
 
 
 
-##### **traitRemoved** (getTraitRemoved,null) : hsl.haxe.Signaler&lt;Dynamic&gt;#####
+##### **traitAdded** (get_traitAdded,null) : msignal.Signal1&lt;<a href="../../composure/traits/TraitPair.html" class="type">TraitPair</a>&lt;Dynamic&gt;&gt;#####
 
 
 
-##### **traits** (default,null) : org.tbyrne.collections.UniqueList&lt;Dynamic&gt;#####
+##### **traitPairs** (default,null) : org.tbyrne.collections.UniqueList&lt;<a href="../../composure/traits/TraitPair.html" class="type">TraitPair</a>&lt;Dynamic&gt;&gt;#####
+
+
+
+##### **traitRemoved** (get_traitRemoved,null) : msignal.Signal1&lt;<a href="../../composure/traits/TraitPair.html" class="type">TraitPair</a>&lt;Dynamic&gt;&gt;#####
 
 
 
 ##Instance Methods:##
 
 
-#####**addTrait** (trait : Dynamic) : Void#####
+#####**addTrait** (traitPair : <a href="../../composure/traits/TraitPair.html" class="type">TraitPair</a>&lt;Dynamic&gt;) : Void#####
 
 
 
@@ -49,12 +52,12 @@
 
 
 
-#####**getTraits** &lt;TraitType&gt;(?TraitType : Class&lt;getTraits.TraitType&gt;) : Array&lt;getTraits.TraitType&gt;#####
+#####**getTraits** &lt;TraitType&gt;(?TraitType : Class&lt;getTraits.TraitType&gt;) : Iterable&lt;getTraits.TraitType&gt;#####
 
 
 
 
-#####**removeTrait** (trait : Dynamic) : Void#####
+#####**removeTrait** (traitPair : <a href="../../composure/traits/TraitPair.html" class="type">TraitPair</a>&lt;Dynamic&gt;) : Void#####
 
 
 

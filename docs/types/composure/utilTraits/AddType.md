@@ -4,42 +4,42 @@
 
 > *Type:* **enum**
 
-> *Defined in:* **composure.utilTraits.TraitFurnisher**
+> *Defined in:* **composure.utilTraits.Furnisher**
 
 
 
 ##Constructors##
 
 
-#####**adoptItem**(newParent : <a href="../../composure/core/ComposeGroup.html" class="type">composure.core.ComposeGroup</a>)#####
+#####**adoptItem**(newParent : <a href="../../composure/core/ComposeGroup.html" class="type">composure.core.ComposeGroup</a>,?adoptMatchedTrait : Bool)#####
 
 
 
-#####**item**(item : <a href="../../composure/core/ComposeItem.html" class="type">composure.core.ComposeItem</a>)#####
+#####**item**(item : <a href="../../composure/core/ComposeItem.html" class="type">composure.core.ComposeItem</a>,?adoptMatchedTrait : Bool)#####
 
 
 
-#####**itemChild**(group : <a href="../../composure/core/ComposeGroup.html" class="type">composure.core.ComposeGroup</a>)#####
+#####**itemChild**(group : <a href="../../composure/core/ComposeGroup.html" class="type">composure.core.ComposeGroup</a>,?adoptMatchedTrait : Bool)#####
 
 
 
-#####**itemSibling**(item : <a href="../../composure/core/ComposeItem.html" class="type">composure.core.ComposeItem</a>)#####
+#####**itemSibling**(item : <a href="../../composure/core/ComposeItem.html" class="type">composure.core.ComposeItem</a>,?adoptMatchedTrait : Bool)#####
 
 
 
-#####**selfChild**#####
+#####**selfChild**(?adoptMatchedTrait : Bool)#####
 
 
 
-#####**selfItem**#####
+#####**selfItem**(?adoptMatchedTrait : Bool)#####
 
 
 
-#####**selfSibling**#####
+#####**selfSibling**(?adoptMatchedTrait : Bool)#####
 
 
 
-#####**traitChild**#####
+#####**traitChild**(?adoptMatchedTrait : Bool)#####
 
 
 
@@ -47,7 +47,7 @@
 
 
 
-#####**traitSibling**#####
+#####**traitSibling**(?adoptMatchedTrait : Bool)#####
 
 
 

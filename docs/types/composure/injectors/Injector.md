@@ -9,14 +9,10 @@
 > *Implements:*
 * **[composure.injectors.IInjector](IInjector)**
 
-> *Subclasses:* **composure.injectors.PropInjector**
-
-
-
 
 
 ##Constructor:##
-#####**new**(interestedTraitType : Class&lt;Dynamic&gt;, addHandler : Dynamic, removeHandler : Dynamic, ?siblings : Bool, ?descendants : Bool, ?ascendants : Bool)#####
+#####**new**(traitType : Dynamic, addHandler : Dynamic, removeHandler : Dynamic, ?siblings : Bool, ?descendants : Bool, ?ascendants : Bool, ?universal : Bool)#####
 
 
 
@@ -38,19 +34,23 @@
 
 > *Inherited from:* composure.injectors.AbstractInjector
 
-##### **interestedTraitType**  : Class&lt;Dynamic&gt;#####
+##### **interestedTraitType** (default,set_interestedTraitType) : Dynamic#####
 
 > *Inherited from:* composure.injectors.AbstractInjector
 
-##### **matchTrait**  : <a href="../../composure/core/ComposeItem.html" class="type">composure.core.ComposeItem</a> -> Dynamic -> <a href="../../composure/injectors/Injector.html" class="type">Injector</a> -> Bool#####
+##### **matchTrait**  : <a href="../../composure/core/ComposeItem.html" class="type">composure.core.ComposeItem</a> -> Dynamic -> <a href="../../composure/injectors/AbstractInjector.html" class="type">AbstractInjector</a> -> Bool#####
 
-
+> *Inherited from:* composure.injectors.AbstractInjector
 
 ##### **maxMatches**  : Int#####
 
-
+> *Inherited from:* composure.injectors.AbstractInjector
 
 ##### **ownerTrait**  : Dynamic#####
+
+> *Inherited from:* composure.injectors.AbstractInjector
+
+##### **ownerTraitTyped**  : <a href="../../composure/traits/ITrait.html" class="type">composure.traits.ITrait</a>#####
 
 > *Inherited from:* composure.injectors.AbstractInjector
 
@@ -70,42 +70,43 @@
 
 > *Inherited from:* composure.injectors.AbstractInjector
 
-##### **stopAscendingAt**  : <a href="../../composure/core/ComposeItem.html" class="type">composure.core.ComposeItem</a> -> Dynamic -> <a href="../../composure/injectors/Injector.html" class="type">Injector</a> -> Bool#####
+##### **stopAscendingAt**  : <a href="../../composure/core/ComposeItem.html" class="type">composure.core.ComposeItem</a> -> Dynamic -> <a href="../../composure/injectors/AbstractInjector.html" class="type">AbstractInjector</a> -> Bool#####
 
+> *Inherited from:* composure.injectors.AbstractInjector
 
+##### **stopDescendingAt**  : <a href="../../composure/core/ComposeItem.html" class="type">composure.core.ComposeItem</a> -> Dynamic -> <a href="../../composure/injectors/AbstractInjector.html" class="type">AbstractInjector</a> -> Bool#####
 
-##### **stopDescendingAt**  : <a href="../../composure/core/ComposeItem.html" class="type">composure.core.ComposeItem</a> -> Dynamic -> <a href="../../composure/injectors/Injector.html" class="type">Injector</a> -> Bool#####
+> *Inherited from:* composure.injectors.AbstractInjector
 
+##### **universal**  : Bool#####
 
+> *Inherited from:* composure.injectors.AbstractInjector
 
 ##Instance Methods:##
 
 
-#####**injectorAdded** (trait : Dynamic, item : <a href="../../composure/core/ComposeItem.html" class="type">composure.core.ComposeItem</a>) : Void#####
+#####**injectorAdded** (traitPair : <a href="../../composure/traits/TraitPair.html" class="type">composure.traits.TraitPair</a>&lt;Dynamic&gt;) : Void#####
 
 > *Inherited from:* **composure.injectors.AbstractInjector**
 
 
-#####**injectorRemoved** (trait : Dynamic, item : <a href="../../composure/core/ComposeItem.html" class="type">composure.core.ComposeItem</a>) : Void#####
+#####**injectorRemoved** (traitPair : <a href="../../composure/traits/TraitPair.html" class="type">composure.traits.TraitPair</a>&lt;Dynamic&gt;) : Void#####
 
 > *Inherited from:* **composure.injectors.AbstractInjector**
 
 
 #####**isInterestedIn** (item : <a href="../../composure/core/ComposeItem.html" class="type">composure.core.ComposeItem</a>, trait : Dynamic) : Bool#####
 
-> *Overrides:* **composure.injectors.AbstractInjector**
-
+> *Inherited from:* **composure.injectors.AbstractInjector**
 
 
 #####**shouldAscend** (item : <a href="../../composure/core/ComposeItem.html" class="type">composure.core.ComposeItem</a>) : Bool#####
 
-> *Overrides:* **composure.injectors.AbstractInjector**
-
+> *Inherited from:* **composure.injectors.AbstractInjector**
 
 
 #####**shouldDescend** (item : <a href="../../composure/core/ComposeItem.html" class="type">composure.core.ComposeItem</a>) : Bool#####
 
-> *Overrides:* **composure.injectors.AbstractInjector**
-
+> *Inherited from:* **composure.injectors.AbstractInjector**
 
 

@@ -1,6 +1,5 @@
 **composure.utilTraits.TraitTypeLimiter**
-<p>
-  TraitTypeLimiter is used to restrict the amount of a certain type of trait
+<p> TraitTypeLimiter is used to restrict the amount of a certain type of trait
   which can be added to a certain item. It could be used, for example, to limit the
   amount of IMatrixTransform traits on a certain item to 1.<br/>
   If the initially added trait (i.e. the last one added before maxCount was reached)
@@ -30,20 +29,16 @@
 ##Instance Variables:##
 
 ##### **group** (default,null) : <a href="../../composure/core/ComposeGroup.html" class="type">composure.core.ComposeGroup</a>#####
-<p>
-	  The group to which this item is added. This is a method of convenience,
+<p> The group to which this item is added. This is a method of convenience,
 	  and returns the 'item' property cast as a ComposeGroup.
-
 </p>
 
 > *Inherited from:* composure.traits.AbstractTrait
 
 ##### **item** (default,set_item) : <a href="../../composure/core/ComposeItem.html" class="type">composure.core.ComposeItem</a>#####
-<p>
-	  The item which this trait is added to. Do not set this manually,
+<p> The item which this trait is added to. Do not set this manually,
 	  the ComposeItem class sets this property automatically when the
 	  trait is added to it.
-
 </p>
 
 > *Inherited from:* composure.traits.AbstractTrait
@@ -60,8 +55,7 @@
 
 
 #####**addInjector** (injector : <a href="../../composure/injectors/IInjector.html" class="type">composure.injectors.IInjector</a>) : Void#####
-<p>
-	  Adds an injector to this trait, each injector is a description of a certain other trait
+<p> Adds an injector to this trait, each injector is a description of a certain other trait
 	  that this trait would like access to.
 </p>
 
@@ -77,9 +71,8 @@
 
 
 
-#####**getInjectors** () : Array&lt;<a href="../../composure/injectors/IInjector.html" class="type">composure.injectors.IInjector</a>&gt;#####
-<p>
-	  This provides a way for this trait to gain access to other traits in the
+#####**getInjectors** () : Iterable&lt;<a href="../../composure/injectors/IInjector.html" class="type">composure.injectors.IInjector</a>&gt;#####
+<p> This provides a way for this trait to gain access to other traits in the
 	  application.
 </p>
 
@@ -96,8 +89,7 @@
 
 
 #####**removeInjector** (injector : <a href="../../composure/injectors/IInjector.html" class="type">composure.injectors.IInjector</a>) : Void#####
-<p>
-	  Removes an injector from this trait.
+<p> Removes an injector from this trait.
 </p>
 
 > *Inherited from:* **composure.traits.AbstractTrait**

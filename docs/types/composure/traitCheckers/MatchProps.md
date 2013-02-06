@@ -1,6 +1,5 @@
 **composure.traitCheckers.MatchProps**
-<p>
-  ...
+<p> ...
 </p>
 
 

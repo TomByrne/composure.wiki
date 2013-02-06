@@ -31,12 +31,22 @@
 
 * [composure.traits.TraitCollection](TraitCollection)
 
+* [composure.traits.TraitPair](TraitPair)
+
+* [composure.utilTraits.AddRule](AddRule)
+
+* [composure.utilTraits.AddTrait](AddTrait)
+
 * [composure.utilTraits.AddType](AddType)
+
+* [composure.utilTraits.Furnisher](Furnisher)
 
 * [composure.utilTraits.ITransmittableTrait](ITransmittableTrait)
 
+* [composure.utilTraits.LazyTraitMap](LazyTraitMap)
+
 * [composure.utilTraits.LimitPolicy](LimitPolicy)
 
-* [composure.utilTraits.TraitFurnisher](TraitFurnisher)
-
 * [composure.utilTraits.TraitTypeLimiter](TraitTypeLimiter)
+
+* [composure.utilTraits.TypeCreator](TypeCreator)

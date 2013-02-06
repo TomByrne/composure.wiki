@@ -7,14 +7,14 @@
 > *Implements:*
 * **[composure.injectors.IInjector](IInjector)**
 
-> *Subclasses:* **composure.injectors.Injector**
 
-
+> *Subclasses:*
+> * **composure.injectors.Injector**> * **composure.injectors.PropInjector**
 
 
 
 ##Constructor:##
-#####**new**(interestedTraitType : Class&lt;Dynamic&gt;, addHandler : Dynamic, removeHandler : Dynamic, ?siblings : Bool, ?descendants : Bool, ?ascendants : Bool)#####
+#####**new**(interestedTraitType : Dynamic, addHandler : Dynamic, removeHandler : Dynamic, ?siblings : Bool, ?descendants : Bool, ?ascendants : Bool, ?universal : Bool)#####
 
 
 
@@ -36,11 +36,23 @@
 
 
 
-##### **interestedTraitType**  : Class&lt;Dynamic&gt;#####
+##### **interestedTraitType** (default,set_interestedTraitType) : Dynamic#####
+
+
+
+##### **matchTrait**  : <a href="../../composure/core/ComposeItem.html" class="type">composure.core.ComposeItem</a> -> Dynamic -> <a href="../../composure/injectors/AbstractInjector.html" class="type">AbstractInjector</a> -> Bool#####
+
+
+
+##### **maxMatches**  : Int#####
 
 
 
 ##### **ownerTrait**  : Dynamic#####
+
+
+
+##### **ownerTraitTyped**  : <a href="../../composure/traits/ITrait.html" class="type">composure.traits.ITrait</a>#####
 
 
 
@@ -60,15 +72,27 @@
 
 
 
+##### **stopAscendingAt**  : <a href="../../composure/core/ComposeItem.html" class="type">composure.core.ComposeItem</a> -> Dynamic -> <a href="../../composure/injectors/AbstractInjector.html" class="type">AbstractInjector</a> -> Bool#####
+
+
+
+##### **stopDescendingAt**  : <a href="../../composure/core/ComposeItem.html" class="type">composure.core.ComposeItem</a> -> Dynamic -> <a href="../../composure/injectors/AbstractInjector.html" class="type">AbstractInjector</a> -> Bool#####
+
+
+
+##### **universal**  : Bool#####
+
+
+
 ##Instance Methods:##
 
 
-#####**injectorAdded** (trait : Dynamic, item : <a href="../../composure/core/ComposeItem.html" class="type">composure.core.ComposeItem</a>) : Void#####
+#####**injectorAdded** (traitPair : <a href="../../composure/traits/TraitPair.html" class="type">composure.traits.TraitPair</a>&lt;Dynamic&gt;) : Void#####
 
 
 
 
-#####**injectorRemoved** (trait : Dynamic, item : <a href="../../composure/core/ComposeItem.html" class="type">composure.core.ComposeItem</a>) : Void#####
+#####**injectorRemoved** (traitPair : <a href="../../composure/traits/TraitPair.html" class="type">composure.traits.TraitPair</a>&lt;Dynamic&gt;) : Void#####
 
 
 

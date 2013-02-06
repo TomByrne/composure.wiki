@@ -1,6 +1,5 @@
 **composure.traits.AbstractTrait**
-<p>
-  The AbstractTrait class can be extended by any trait to gain access
+<p> The AbstractTrait class can be extended by any trait to gain access
   to the trait to which it is added. It also allows traits to access
   other traits in the application either via the injection metadata
   or via manually adding injectors via the addInjector method.<br/>
@@ -23,7 +22,7 @@
 
 
 > *Subclasses:*
-> * **composure.utilTraits.TraitFurnisher**> * **composure.utilTraits.TraitTypeLimiter**
+> * **composure.utilTraits.Furnisher**> * **composure.utilTraits.TraitTypeLimiter**
 
 
 
@@ -31,7 +30,7 @@
 #####**new**(?ownerTrait : Dynamic)#####
 
 
-> *Parameters:*  `ownerTrait` When using this Class as a Proxied Trait, pass through the actual trait object as the first parameter. 
+> *Parameters:*  `ownerTrait` When using this Class as a Proxied Trait, pass through the actual trait object as the first parameter.
 
 
 
@@ -44,20 +43,16 @@
 ##Instance Variables:##
 
 ##### **group** (default,null) : <a href="../../composure/core/ComposeGroup.html" class="type">composure.core.ComposeGroup</a>#####
-<p>
-	  The group to which this item is added. This is a method of convenience,
+<p> The group to which this item is added. This is a method of convenience,
 	  and returns the 'item' property cast as a ComposeGroup.
-
 </p>
 
 
 
 ##### **item** (default,set_item) : <a href="../../composure/core/ComposeItem.html" class="type">composure.core.ComposeItem</a>#####
-<p>
-	  The item which this trait is added to. Do not set this manually,
+<p> The item which this trait is added to. Do not set this manually,
 	  the ComposeItem class sets this property automatically when the
 	  trait is added to it.
-
 </p>
 
 
@@ -66,8 +61,7 @@
 
 
 #####**addInjector** (injector : <a href="../../composure/injectors/IInjector.html" class="type">composure.injectors.IInjector</a>) : Void#####
-<p>
-	  Adds an injector to this trait, each injector is a description of a certain other trait
+<p> Adds an injector to this trait, each injector is a description of a certain other trait
 	  that this trait would like access to.
 </p>
 
@@ -83,9 +77,8 @@
 
 
 
-#####**getInjectors** () : Array&lt;<a href="../../composure/injectors/IInjector.html" class="type">composure.injectors.IInjector</a>&gt;#####
-<p>
-	  This provides a way for this trait to gain access to other traits in the
+#####**getInjectors** () : Iterable&lt;<a href="../../composure/injectors/IInjector.html" class="type">composure.injectors.IInjector</a>&gt;#####
+<p> This provides a way for this trait to gain access to other traits in the
 	  application.
 </p>
 
@@ -102,8 +95,7 @@
 
 
 #####**removeInjector** (injector : <a href="../../composure/injectors/IInjector.html" class="type">composure.injectors.IInjector</a>) : Void#####
-<p>
-	  Removes an injector from this trait.
+<p> Removes an injector from this trait.
 </p>
 
 

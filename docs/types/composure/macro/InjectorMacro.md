@@ -1,6 +1,5 @@
 **composure.macro.InjectorMacro**
-<p>
-  The InjectorMacro is used to convert inject metadata into IInjector objects.
+<p> The InjectorMacro is used to convert inject metadata into IInjector objects.
   It gets run at compile-time using the build metadata:<br/>
   '@build(composure.macro.InjectorMacro.inject())'<br/>
   which should be added directly above your trait class definition.<br/>
