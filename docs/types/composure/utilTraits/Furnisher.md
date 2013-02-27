@@ -29,11 +29,19 @@
 
 
 ##Constructor:##
-#####**new**(?concernedTraitType : Dynamic, ?addTraits : Array&lt;<a href="../../composure/utilTraits/AddTrait.html" class="type">AddTrait</a>&gt;, ?addType : <a href="../../composure/utilTraits/AddType.html" class="type">AddType</a>, ?searchSiblings : Bool, ?searchDescendants : Bool, ?searchAscendants : Bool)#####
+#####**new**(?concernedTraitType : Dynamic, ?addTraits : Array&lt;<a href="../../composure/utilTraits/AddTrait.html" class="type">AddTrait</a>&gt;, ?addType : <a href="../../composure/utilTraits/AddType.html" class="type">AddType</a>, ?searchSiblings : Bool, ?searchDescendants : Bool, ?searchAscendants : Bool, ?checkEnumParams : Array&lt;Int&gt;)#####
 
 
 
 ##Instance Variables:##
+
+##### **checkEnumParams** (get_checkEnumParams,set_checkEnumParams) : Array&lt;Int&gt;#####
+
+
+
+##### **checkProps** (get_checkProps,set_checkProps) : Hash&lt;Dynamic&gt;#####
+
+
 
 ##### **concernedTraitType** (default,set_concernedTraitType) : Dynamic#####
 
@@ -69,6 +77,16 @@
 ##Instance Methods:##
 
 
+#####**add** (addTrait : <a href="../../composure/utilTraits/AddTrait.html" class="type">AddTrait</a>) : Void#####
+
+
+
+
+#####**addFact** (factory : Dynamic -> Dynamic, ?unlessType : Class&lt;Dynamic&gt;) : Void#####
+
+
+
+
 #####**addInjector** (injector : <a href="../../composure/injectors/IInjector.html" class="type">composure.injectors.IInjector</a>) : Void#####
 <p> Adds an injector to this trait, each injector is a description of a certain other trait
 	  that this trait would like access to.
@@ -86,7 +104,12 @@
 
 
 
-#####**addTrait** (addTrait : <a href="../../composure/utilTraits/AddTrait.html" class="type">AddTrait</a>) : Void#####
+#####**addInst** (inst : Dynamic, ?unlessType : Class&lt;Dynamic&gt;) : Void#####
+
+
+
+
+#####**addType** (type : Class&lt;Dynamic&gt;, ?unlessType : Class&lt;Dynamic&gt;) : Void#####
 
 
 
@@ -122,6 +145,11 @@
 
 > *See:*  `addInjector`
 
+
+
+
+
+#####**setCheckProps** (obj : Dynamic) : Void#####
 
 
 

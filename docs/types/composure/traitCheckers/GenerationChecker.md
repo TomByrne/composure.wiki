@@ -8,7 +8,7 @@
 ##Static Methods:##
 
 
-#####**create** (?maxGenerations : Int, ?descending : Bool, ?relatedItem : <a href="../../composure/traitCheckers/ItemType.html" class="type">ItemType</a>) : <a href="../../composure/core/ComposeItem.html" class="type">composure.core.ComposeItem</a> -> Dynamic -> <a href="../../composure/injectors/Injector.html" class="type">composure.injectors.Injector</a> -> Bool#####
+#####**create** (?maxGenerations : Int, ?descending : Bool, ?relatedItem : <a href="../../composure/traitCheckers/ItemType.html" class="type">ItemType</a>) : <a href="../../composure/core/ComposeItem.html" class="type">composure.core.ComposeItem</a> -> Dynamic -> <a href="../../composure/injectors/AbstractInjector.html" class="type">composure.injectors.AbstractInjector</a> -> Bool#####
 <p> The create method can be used to limit the scope of a certain Injector
 	  to a certain amount of generations. It generates a function which can be assigned
 	  to either the stopDescendingAt or stopAscendingAt properties of the Injector class.<br/>

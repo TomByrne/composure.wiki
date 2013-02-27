@@ -169,13 +169,13 @@
 
 
 
-#####**getTrait** &lt;TraitType&gt;(TraitType : Class&lt;getTrait.TraitType&gt;) : getTrait.TraitType#####
+#####**getTrait** (traitType : Dynamic) : Dynamic#####
 <p> Gets the first trait of a certain type.
 </p>
 
 > *Inherited from:* **composure.core.ComposeItem**
 
-> *Parameters:*  `TraitType` The type which the returned trait must implement.
+> *Parameters:*  `traitType` The type which the returned trait must implement.
 
 
 > *Returns:*  A trait object, returns null if no matching trait is found.
@@ -187,7 +187,7 @@
 
 
 
-#####**getTraits** &lt;TraitType&gt;(?TraitType : Class&lt;getTraits.TraitType&gt;) : Iterable&lt;getTraits.TraitType&gt;#####
+#####**getTraits** (?TraitType : Dynamic) : Iterable&lt;Dynamic&gt;#####
 <p> Gets a list of traits of a certain type.
 </p>
 

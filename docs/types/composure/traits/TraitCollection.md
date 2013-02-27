@@ -47,12 +47,12 @@
 
 
 
-#####**getTrait** &lt;TraitType&gt;(TraitType : Class&lt;getTrait.TraitType&gt;) : getTrait.TraitType#####
+#####**getTrait** (traitType : Dynamic) : Dynamic#####
 
 
 
 
-#####**getTraits** &lt;TraitType&gt;(?TraitType : Class&lt;getTraits.TraitType&gt;) : Iterable&lt;getTraits.TraitType&gt;#####
+#####**getTraits** (?traitType : Dynamic) : Iterable&lt;Dynamic&gt;#####
 
 
 
@@ -62,7 +62,7 @@
 
 
 
-#####**validateCache** &lt;TraitType&gt;(matchType : Class&lt;validateCache.TraitType&gt;) : <a href="../../composure/traits/_TraitCollection/TraitTypeCache.html" class="type">composure.traits._TraitCollection.TraitTypeCache</a>&lt;validateCache.TraitType&gt;#####
+#####**validateCache** (matchType : Dynamic) : <a href="../../composure/traits/_TraitCollection/TraitTypeCache.html" class="type">composure.traits._TraitCollection.TraitTypeCache</a>&lt;Dynamic&gt;#####
 
 
 

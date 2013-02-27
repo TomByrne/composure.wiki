@@ -32,6 +32,14 @@
 
 > *Inherited from:* composure.injectors.AbstractInjector
 
+##### **checkEnumParams**  : Array&lt;Int&gt;#####
+
+> *Inherited from:* composure.injectors.AbstractInjector
+
+##### **checkProps**  : Hash&lt;Dynamic&gt;#####
+
+> *Inherited from:* composure.injectors.AbstractInjector
+
 ##### **descendants**  : Bool#####
 
 > *Inherited from:* composure.injectors.AbstractInjector

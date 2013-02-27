@@ -12,7 +12,7 @@
 
 
 ##Constructor:##
-#####**new**(traitType : Dynamic, addHandler : Dynamic, removeHandler : Dynamic, ?siblings : Bool, ?descendants : Bool, ?ascendants : Bool, ?universal : Bool)#####
+#####**new**(traitType : Dynamic, addHandler : Dynamic, removeHandler : Dynamic, ?siblings : Bool, ?descendants : Bool, ?ascendants : Bool, ?universal : Bool, ?passThroughItem : Bool, ?passThroughInjector : Bool)#####
 
 
 
@@ -27,6 +27,14 @@
 > *Inherited from:* composure.injectors.AbstractInjector
 
 ##### **ascendants**  : Bool#####
+
+> *Inherited from:* composure.injectors.AbstractInjector
+
+##### **checkEnumParams**  : Array&lt;Int&gt;#####
+
+> *Inherited from:* composure.injectors.AbstractInjector
+
+##### **checkProps**  : Hash&lt;Dynamic&gt;#####
 
 > *Inherited from:* composure.injectors.AbstractInjector
 

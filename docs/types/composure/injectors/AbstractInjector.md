@@ -14,7 +14,7 @@
 
 
 ##Constructor:##
-#####**new**(interestedTraitType : Dynamic, addHandler : Dynamic, removeHandler : Dynamic, ?siblings : Bool, ?descendants : Bool, ?ascendants : Bool, ?universal : Bool)#####
+#####**new**(interestedTraitType : Dynamic, addHandler : Dynamic, removeHandler : Dynamic, ?siblings : Bool, ?descendants : Bool, ?ascendants : Bool, ?universal : Bool, ?passThroughItem : Bool, ?passThroughInjector : Bool)#####
 
 
 
@@ -29,6 +29,14 @@
 
 
 ##### **ascendants**  : Bool#####
+
+
+
+##### **checkEnumParams**  : Array&lt;Int&gt;#####
+
+
+
+##### **checkProps**  : Hash&lt;Dynamic&gt;#####
 
 
 
