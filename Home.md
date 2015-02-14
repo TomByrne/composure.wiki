@@ -17,12 +17,11 @@ These ComposeGroups must be added to the ComposeRoot object to be active, and ca
 * [Hello World](http://github.com/TomByrne/composure-hx/wiki/Hello-World)
 * [ComposeGroup, ComposeRoot & ComposeItem](http://github.com/TomByrne/composure-hx/wiki/ComposeGroup,-ComposeRoot-&-ComposeItem)
 * [Dependency Injection & metadata](http://github.com/TomByrne/composure-hx/wiki/Dependency-Injection-&-metadata)
+* [Using Promises](http://github.com/TomByrne/composure/wiki/Using-Promises)
 
 **More**
 * [Manually adding Injectors](http://github.com/TomByrne/composure-hx/wiki/Manually-Adding-Injectors)
 * [Coupling Display Hierarchies and Composure (Using EaselJS example)](http://github.com/TomByrne/composure-hx/wiki/Coupling-Display-Hierarchies-and-Composure-(Using-EaselJS-example\))
 * [Macro under-the-hood & Proxy Traits](http://github.com/TomByrne/composure-hx/wiki/Macro-under-the-hood-&-Proxy-Traits)
-
-**[Generated Documentation](http://github.com/TomByrne/composure-hx/wiki/Documentation---All-Classes)**
 
 
