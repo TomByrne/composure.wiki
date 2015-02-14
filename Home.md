@@ -14,14 +14,14 @@ Each conceptual item in your game/app will be a ComposeGroup, with a bunch of Tr
 These ComposeGroups must be added to the ComposeRoot object to be active, and can also be parented to other ComposeGroup objects (forming a heirarchy).
 
 **Basics**
-* [Hello World](http://github.com/TomByrne/composure-hx/wiki/Hello-World)
-* [ComposeGroup, ComposeRoot & ComposeItem](http://github.com/TomByrne/composure-hx/wiki/ComposeGroup,-ComposeRoot-&-ComposeItem)
-* [Dependency Injection & metadata](http://github.com/TomByrne/composure-hx/wiki/Dependency-Injection-&-metadata)
+* [Hello World](http://github.com/TomByrne/composure/wiki/Hello-World)
+* [ComposeGroup, ComposeRoot & ComposeItem](http://github.com/TomByrne/composure/wiki/ComposeGroup,-ComposeRoot-&-ComposeItem)
+* [Dependency Injection & metadata](http://github.com/TomByrne/composure/wiki/Dependency-Injection-&-metadata)
 * [Using Promises](http://github.com/TomByrne/composure/wiki/Using-Promises)
 
 **More**
-* [Manually adding Injectors](http://github.com/TomByrne/composure-hx/wiki/Manually-Adding-Injectors)
-* [Coupling Display Hierarchies and Composure (Using EaselJS example)](http://github.com/TomByrne/composure-hx/wiki/Coupling-Display-Hierarchies-and-Composure-(Using-EaselJS-example\))
-* [Macro under-the-hood & Proxy Traits](http://github.com/TomByrne/composure-hx/wiki/Macro-under-the-hood-&-Proxy-Traits)
+* [Manually adding Injectors](http://github.com/TomByrne/composure/wiki/Manually-Adding-Injectors)
+* [Coupling Display Hierarchies and Composure (Using EaselJS example)](http://github.com/TomByrne/composure/wiki/Coupling-Display-Hierarchies-and-Composure-(Using-EaselJS-example\))
+* [Macro under-the-hood & Proxy Traits](http://github.com/TomByrne/composure/wiki/Macro-under-the-hood-&-Proxy-Traits)
 
 
