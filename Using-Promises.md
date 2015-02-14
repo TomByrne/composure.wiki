@@ -32,6 +32,6 @@ Notice that it is possible to use non-injected variables in your promises (`acti
 
 **How promises behave**
 
-- The first call to your bound method will be called as soon as all applicable variables have been injected, the `met` parameter will allows be `true` on the first call.
+- The first call to your bound method will be called as soon as all applicable variables have been injected, the `met` parameter will always be `true` on the first call.
 - If any of the properties get set to another value, then the method will be called twice, once before the property is committed with `met=false`, then again after the value has been set with `met=true`. This will really only happen when promises are pointing to non-injected properties (which are set outside of the composure framework).
 - If any of the applicable traits are removed (i.e. the property is set to null) then the method will be called again with `met=false`
