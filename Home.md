@@ -21,7 +21,7 @@ These ComposeGroups must be added to the ComposeRoot object to be active, and ca
 
 **More**
 * [Manually adding Injectors](http://github.com/TomByrne/composure/wiki/Manually-Adding-Injectors)
-* [Coupling Display Hierarchies and Composure \(Using EaselJS example\)](http://github.com/TomByrne/composure/wiki/Coupling-Display-Hierarchies-and-Composure-\(Using-EaselJS-example\))
+* [Coupling Display Hierarchies and Composure \(Using EaselJS example\)](http://github.com/TomByrne/composure/wiki/Coupling-Display-Hierarchies-and-Composure---Using-EaselJS-example)
 * [Macro under-the-hood & Proxy Traits](http://github.com/TomByrne/composure/wiki/Macro-under-the-hood-&-Proxy-Traits)
 
 
